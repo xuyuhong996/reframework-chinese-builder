@@ -13,7 +13,7 @@
     },
     "559243286": {
       "name": "REFramework-01422.zip",
-      "downloadCount": 27
+      "downloadCount": 28
     },
     "568554899": {
       "name": "REFramework-01424.zip",
@@ -21,7 +21,7 @@
     },
     "544150059": {
       "name": "REFramework-01415.zip",
-      "downloadCount": 9
+      "downloadCount": 10
     },
     "555754091": {
       "name": "REFramework-01421.zip",
@@ -85,7 +85,7 @@
     },
     "701801839": {
       "name": "REFramework-Nightly-01436.zip",
-      "downloadCount": 38
+      "downloadCount": 39
     },
     "704936456": {
       "name": "REFramework-Nightly-01437.zip",
@@ -105,11 +105,11 @@
     },
     "758746319": {
       "name": "REFramework-Nightly-01441.zip",
-      "downloadCount": 220
+      "downloadCount": 222
     },
     "783003268": {
       "name": "REFramework-Nightly-01451.zip",
-      "downloadCount": 238
+      "downloadCount": 272
     }
   },
   "history": [
@@ -344,7 +344,11 @@
     {
       "date": "2026-11-29",
       "total": 1965
+    },
+    {
+      "date": "2026-11-30",
+      "total": 2004
     }
   ],
-  "updatedAt": "2026-11-29T17:23:59+08:00"
+  "updatedAt": "2026-11-30T18:33:28+08:00"
 }
