@@ -13,6 +13,10 @@ on:
         description: "正式发布；关闭时仅保存测试包"
         type: boolean
         default: true
+      skip_if_current:
+        description: "兜底检查使用：版本已经同步时跳过重复构建"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -35,7 +39,7 @@ jobs:
       - id: interval
         env:
           GH_TOKEN: ${{ github.token }}
-          FORCE_BUILD: ${{ github.event_name == 'workflow_dispatch' }}
+          FORCE_BUILD: ${{ github.event_name == 'workflow_dispatch' && !inputs.skip_if_current }}
           CHECK_ONLY: ${{ github.event_name == 'workflow_dispatch' && inputs.check_only }}
         shell: bash
         run: |
