@@ -235,6 +235,7 @@ def credential(repository):
         text=True,
         encoding="utf-8",
         check=False,
+        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         env={**os.environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "Never"},
     )
     values = dict(line.split("=", 1) for line in result.stdout.splitlines() if "=" in line)
