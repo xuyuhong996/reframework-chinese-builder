@@ -1,0 +1,62 @@
+name: 云端持续检查上游
+run-name: 上游检查 ${{ inputs.probe && '一分钟联调' || '三十分钟循环' }}
+
+on:
+  schedule:
+    - cron: "19,49 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/watch-upstream.yml
+      - scripts/watch_upstream.py
+      - scripts/github_actions.py
+  workflow_run:
+    workflows: ["检查代码", "更新汉化包下载趋势", "Build and release REFramework Chinese"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: "使用一分钟联调计时器；下一轮自动回到正式三十分钟计时器"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: upstream-check-${{ inputs.probe && 'probe' || 'loop' }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: >-
+      github.repository == 'xuyuhong996/reframework-chinese-builder' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' ||
+       github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: ${{ inputs.probe && 'upstream-check-probe' || 'upstream-check' }}
+    env:
+      PYTHONUTF8: "1"
+      GITHUB_TOKEN: ${{ github.token }}
+      PROBE: ${{ inputs.probe }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: 核对官方版本并按需补跑
+        run: python -m scripts.watch_upstream check
+
+      - name: 创建下一轮云端检查
+        # 查询失败也继续检查链；人工取消、停用工作流或计时器异常时停止。
+        if: always() && !cancelled()
+        run: python -m scripts.watch_upstream next

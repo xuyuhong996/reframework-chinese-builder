@@ -14,7 +14,7 @@ on:
         type: boolean
         default: true
       skip_if_current:
-        description: "兜底检查使用：版本已经同步时跳过重复构建"
+        description: "自动检查使用：版本已经同步时跳过重复构建"
         type: boolean
         default: false
 
