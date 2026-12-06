@@ -5,7 +5,7 @@
   "assets": {
     "542299883": {
       "name": "REFramework-01414.zip",
-      "downloadCount": 33
+      "downloadCount": 34
     },
     "540984589": {
       "name": "REFramework-01409.zip",
@@ -41,7 +41,7 @@
     },
     "538765050": {
       "name": "REFramework-01398.zip",
-      "downloadCount": 7
+      "downloadCount": 8
     },
     "538765563": {
       "name": "REFramework-01398.zip",
@@ -85,7 +85,7 @@
     },
     "701801839": {
       "name": "REFramework-Nightly-01436.zip",
-      "downloadCount": 40
+      "downloadCount": 41
     },
     "704936456": {
       "name": "REFramework-Nightly-01437.zip",
@@ -109,7 +109,7 @@
     },
     "783003268": {
       "name": "REFramework-Nightly-01451.zip",
-      "downloadCount": 326
+      "downloadCount": 328
     },
     "821818457": {
       "name": "REFramework-Nightly-01465.zip",
@@ -117,7 +117,7 @@
     },
     "826480174": {
       "name": "REFramework-Nightly-01466.zip",
-      "downloadCount": 101
+      "downloadCount": 167
     }
   },
   "history": [
@@ -372,7 +372,11 @@
     {
       "date": "2026-12-05",
       "total": 2207
+    },
+    {
+      "date": "2026-12-06",
+      "total": 2278
     }
   ],
-  "updatedAt": "2026-12-05T17:45:20+08:00"
+  "updatedAt": "2026-12-06T17:26:56+08:00"
 }
