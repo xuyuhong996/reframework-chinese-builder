@@ -15,6 +15,7 @@ from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
 from scripts.build_support import writeMessage
+from scripts.download_stats_policy import shouldPersistSample
 from scripts.repository_identity import currentRepository
 
 API_BASE_URL = "https://api.github.com"
@@ -384,7 +385,7 @@ def renderSvg(data):
     history = recentHistory(data["history"])
     yMax = chartScale(history)
     description = (
-        "每小时刷新 GitHub 发布中 ZIP 附件的累计下载次数，同一天保留最后一次采样。"
+        "约每五分钟检查 GitHub 发布中 ZIP 附件的累计下载次数，同一天保留最后一次采样。"
         "包含已观测后删除的历史包，不含校验文件、网盘和自动源码下载，不代表独立用户数。"
         "历史趋势从首次采样日起记录，缺少采样的日期没有补造下载数据。"
     )
@@ -436,6 +437,13 @@ def collectStats(repository, token, paths, opener=urlopen):
     previous = readHistory(historyPath, repository)
     assetCounts = fetchAssetCounts(repository, token, opener)
     updated = updateHistory(previous, assetCounts, datetime.now(timezone.utc))
+    if (
+        not shouldPersistSample(previous, updated)
+        and svgPath.exists()
+        and svgPath.read_text(encoding="utf-8") == renderSvg(previous)
+    ):
+        writeMessage("下载计数未变化，保留现有图表；最多每小时更新一次采样时间。")
+        return previous
     writeStats(updated, historyPath, svgPath)
     return updated
 

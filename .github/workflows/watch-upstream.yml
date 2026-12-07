@@ -12,7 +12,7 @@ on:
       - scripts/github_actions.py
       - scripts/download_stats_schedule.py
   workflow_run:
-    workflows: ["检查代码", "更新汉化包下载趋势", "Build and release REFramework Chinese"]
+    workflows: ["检查代码", "Build and release REFramework Chinese"]
     types: [completed]
     branches: [main]
   workflow_dispatch:

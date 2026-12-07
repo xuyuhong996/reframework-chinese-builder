@@ -1,12 +1,21 @@
 name: 更新汉化包下载趋势
+run-name: 下载计数 五分钟检查
 
 on:
   schedule:
     - cron: "37 * * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/download-stats.yml
+      - scripts/download_stats_policy.py
+      - scripts/download_stats_schedule.py
+      - scripts/update_download_stats.py
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: download-stats-${{ github.repository }}
@@ -14,7 +23,13 @@ concurrency:
 
 jobs:
   update:
+    if: github.repository == 'xuyuhong996/reframework-chinese-builder' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: download-count
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      PYTHONUTF8: "1"
     steps:
       - uses: actions/checkout@v7
         with:
@@ -23,6 +38,9 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
+
+      - name: 核对五分钟等待计时器
+        run: python -m scripts.download_stats_schedule verify
 
       - name: 采样并保存真实下载趋势
         env:
@@ -60,3 +78,8 @@ jobs:
           done
           echo '连续遇到远端更新，本次停止；原有远端历史保持完整。' >&2
           exit 1
+
+      - name: 创建下一轮下载计数检查
+        # 采样接口失败仍继续检查；人工取消或停用时停止。
+        if: always() && !cancelled()
+        run: python -m scripts.download_stats_schedule next

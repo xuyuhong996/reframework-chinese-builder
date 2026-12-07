@@ -1,14 +1,32 @@
 """云端检查使用的 GitHub 接口，只读可重试，派发请求只发送一次。"""
 
 import json
+import os
+from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
+from scripts.build_support import writeMessage
 from scripts.notify_nexus import requestHeaders
 
 REQUEST_TIMEOUT_SECONDS = 20
 READ_ATTEMPTS = 3
 ACTIVE_STATUSES = frozenset({"queued", "in_progress", "waiting", "pending", "requested"})
+
+
+def report(message):
+    writeMessage(message)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with Path(summary).open("a", encoding="utf-8") as output:
+            output.write(message + "\n\n")
+
+
+def validateWaitTimer(client, name, expectedMinutes):
+    environment = client.request(f"/environments/{name}")
+    timers = [rule["wait_timer"] for rule in environment["protection_rules"] if rule["type"] == "wait_timer"]
+    if timers != [expectedMinutes]:
+        raise ValueError(f"{name} 必须配置 {expectedMinutes} 分钟等待，已停止，避免连续空转。")
 
 
 class NoRedirectHandler(HTTPRedirectHandler):

@@ -5,11 +5,9 @@ import os
 import re
 import sys
 from datetime import datetime, timezone
-from pathlib import Path
 
-from scripts.build_support import writeMessage
 from scripts.download_stats_schedule import checkDownloadStats
-from scripts.github_actions import ACTIVE_STATUSES, GitHubClient
+from scripts.github_actions import ACTIVE_STATUSES, GitHubClient, report, validateWaitTimer
 from scripts.notify_nexus import SOURCE_REPOSITORY
 from scripts.update_download_stats import HISTORY_PATH
 from scripts.upstream_release import UpstreamRelease
@@ -24,21 +22,10 @@ PROBE_INTERVAL_MINUTES = 1
 HASH_PREFIX_LENGTH = 12
 
 
-def report(message):
-    writeMessage(message)
-    summary = os.environ.get("GITHUB_STEP_SUMMARY")
-    if summary:
-        with Path(summary).open("a", encoding="utf-8") as output:
-            output.write(message + "\n\n")
-
-
 def validateEnvironment(client, probe=False):
     name = PROBE_ENVIRONMENT if probe else ENVIRONMENT
     expected = PROBE_INTERVAL_MINUTES if probe else INTERVAL_MINUTES
-    environment = client.request(f"/environments/{name}")
-    timers = [rule["wait_timer"] for rule in environment["protection_rules"] if rule["type"] == "wait_timer"]
-    if timers != [expected]:
-        raise ValueError(f"{name} 必须配置 {expected} 分钟等待，已停止，避免连续空转。")
+    validateWaitTimer(client, name, expected)
 
 
 def publishedSource(release):
