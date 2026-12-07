@@ -4,11 +4,14 @@ import argparse
 import os
 import re
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 from scripts.build_support import writeMessage
-from scripts.github_actions import GitHubClient
+from scripts.download_stats_schedule import checkDownloadStats
+from scripts.github_actions import ACTIVE_STATUSES, GitHubClient
 from scripts.notify_nexus import SOURCE_REPOSITORY
+from scripts.update_download_stats import HISTORY_PATH
 from scripts.upstream_release import UpstreamRelease
 
 UPSTREAM = "praydog/REFramework-nightly"
@@ -19,7 +22,6 @@ PROBE_ENVIRONMENT = "upstream-check-probe"
 INTERVAL_MINUTES = 30
 PROBE_INTERVAL_MINUTES = 1
 HASH_PREFIX_LENGTH = 12
-ACTIVE_STATUSES = frozenset({"queued", "in_progress", "waiting", "pending", "requested"})
 
 
 def report(message):
@@ -104,7 +106,7 @@ def scheduleNext(client, runId):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("action", choices=("check", "next"))
+    parser.add_argument("action", choices=("check", "downloads", "next"))
     arguments = parser.parse_args()
     try:
         token = os.environ.get("GITHUB_TOKEN", "").strip()
@@ -118,6 +120,9 @@ def main():
         client = GitHubClient(SOURCE_REPOSITORY, token)
         if arguments.action == "check":
             checkUpstream(client, os.environ.get("PROBE") == "true")
+        elif arguments.action == "downloads":
+            validateEnvironment(client, os.environ.get("PROBE") == "true")
+            report(checkDownloadStats(client, HISTORY_PATH, datetime.now(timezone.utc)))
         else:
             scheduleNext(client, int(os.environ["GITHUB_RUN_ID"]))
         return 0

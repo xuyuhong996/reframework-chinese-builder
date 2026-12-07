@@ -8,6 +8,7 @@ from scripts.notify_nexus import requestHeaders
 
 REQUEST_TIMEOUT_SECONDS = 20
 READ_ATTEMPTS = 3
+ACTIVE_STATUSES = frozenset({"queued", "in_progress", "waiting", "pending", "requested"})
 
 
 class NoRedirectHandler(HTTPRedirectHandler):

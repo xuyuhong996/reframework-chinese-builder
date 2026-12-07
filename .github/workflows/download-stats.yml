@@ -2,7 +2,7 @@ name: 更新汉化包下载趋势
 
 on:
   schedule:
-    - cron: "37 1 * * *"
+    - cron: "37 * * * *"
   workflow_dispatch:
 
 permissions:

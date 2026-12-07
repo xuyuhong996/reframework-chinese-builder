@@ -357,6 +357,10 @@ def chartFooter(data):
     history = data["history"]
     startDate = history[ZERO_COUNT]["date"] if history else "首次采样后"
     updatedDate = history[-ONE_POINT]["date"] if history else "暂无"
+    if data.get("updatedAt"):
+        updatedDate = (
+            datetime.fromisoformat(data["updatedAt"]).astimezone(CHINA_TIMEZONE).strftime("%Y-%m-%d %H:%M")
+        )
     elements = [
         textElement(
             (CARD_PADDING, FOOTER_Y),
@@ -380,7 +384,7 @@ def renderSvg(data):
     history = recentHistory(data["history"])
     yMax = chartScale(history)
     description = (
-        "每天记录 GitHub 发布中 ZIP 附件的累计下载次数。"
+        "每小时刷新 GitHub 发布中 ZIP 附件的累计下载次数，同一天保留最后一次采样。"
         "包含已观测后删除的历史包，不含校验文件、网盘和自动源码下载，不代表独立用户数。"
         "历史趋势从首次采样日起记录，缺少采样的日期没有补造下载数据。"
     )

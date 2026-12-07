@@ -10,6 +10,7 @@ on:
       - .github/workflows/watch-upstream.yml
       - scripts/watch_upstream.py
       - scripts/github_actions.py
+      - scripts/download_stats_schedule.py
   workflow_run:
     workflows: ["检查代码", "更新汉化包下载趋势", "Build and release REFramework Chinese"]
     types: [completed]
@@ -55,6 +56,11 @@ jobs:
 
       - name: 核对官方版本并按需补跑
         run: python -m scripts.watch_upstream check
+
+      - name: 检查下载计数并补采样
+        # 上游查询失败不阻塞下载统计；人工取消时不再触发新任务。
+        if: always() && !cancelled()
+        run: python -m scripts.watch_upstream downloads
 
       - name: 创建下一轮云端检查
         # 查询失败也继续检查链；人工取消、停用工作流或计时器异常时停止。
