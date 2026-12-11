@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-03",
-  "criteria": "各游戏按 N 网全部时间认可数降序筛选，只纳入依赖 REFramework 且英文经过本前置翻译入口的独立模组。过滤列表序号不冒充全站排名；外观、纯数据、独立程序及无法核对翻译路径的原包不计入。",
+  "updated_at": "2026-12-11",
+  "criteria": "各游戏按 N 网全部时间认可数降序筛选，只纳入依赖 REFramework 且英文经过本前置翻译入口的独立模组。过滤列表序号不冒充全站排名；外观、纯数据、独立程序及无法核对翻译路径的原包不计入。 另按用户请求补充已核对的指定 Mod，不将其清单位置作为排名。",
   "verification": "原包或固定提交源码已静态核对；词库加载与生成检查通过。本轮内容未重新打包，游戏内效果尚未验证。",
   "games": [
     {
@@ -19781,6 +19781,2528 @@
             }
           ],
           "source_review_status": "reviewed_existing_scope"
+        },
+        {
+          "id": 7813,
+          "name": "RE4R Ultimate Trainer 1.4.2 - REFramework UI Fix (Unofficial)",
+          "url": "https://www.nexusmods.com/residentevil42023/mods/7813",
+          "version": "1.4.2（Single DLL 修复整合包）",
+          "version_kind": "file",
+          "source_type": "nexus_archive",
+          "source_file": "RE4R Ultimate Trainer Fix 7813 11 2026-12-02T20-26Z XT03kr1Wr.zip",
+          "sha256": "3443490dc9b130fcaf72f61d8ce9804faf4d63802e0ea110480c20f00f810bf0",
+          "source_binary_sha256": "7b5422e094549b78ad48425bbe4e767ae5d32573f3a5a5d0df2a77e729a9fab6",
+          "scope": "固定菜单、玩家／队友／镜头／物品栏／敌人／佣兵设置、提示与角色外观；含猫耳换弹、佣兵存档及队友崩溃保护的固定选项。运行时拼接的诊断状态、数值标签和游戏物品名可能保留原文。",
+          "dictionary_status": "partial",
+          "source_checked": true,
+          "game_verified": false,
+          "release_verified": false,
+          "requires_reframework": true,
+          "translation_path_verified": true,
+          "built_in_chinese": false,
+          "dictionary_refs": [
+            {
+              "kind": "exact",
+              "key": "(Skin) Ada Default"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Ada Dress"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Ada NPC/Pre-DLC"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Ada Super Undercover"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Ada Undercover(RE2)"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Ashley Armor"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Ashley Casual"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Ashley Jacket"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Ashley No Jacket"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Ashley Romantic"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Chainsaw Sister 1"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Chainsaw Sister 2"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Cow Head"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Cultist"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Garrador"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Gloria a Las Plagas"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Hunk"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Hunnigan"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Knight Feathers"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Knight Golden"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Knight Normal Helmet"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Knight Round Helmet"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Krauser"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Leon Casual"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Leon Hero"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Leon Jacket"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Leon No Jacket"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Leon Pinstripe"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Leon RPD"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Leon Romantic"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Leon Villain"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Luis"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Luis NPC"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Mendez Human"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Mendez Monster"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Merchant"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Monk Female"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Monk Hood 1"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Monk Hood 2"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) NPC/Pre-DLC Ada"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Novistador"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Peasant"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Pig Face"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Pilot Blue"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Pilot Green"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Police Officer 1"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Police Officer 2"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Regenerator"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Sacrificial Girl 1"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Sacrificial Girl 2"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Saddler"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Salazar"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Salvador"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Soldier"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) U3 Blue"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) U3 Red"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Wesker"
+            },
+            {
+              "kind": "exact",
+              "key": "(Skin) Zombie Monk"
+            },
+            {
+              "kind": "exact",
+              "key": "About"
+            },
+            {
+              "kind": "exact",
+              "key": "Action Points"
+            },
+            {
+              "kind": "exact",
+              "key": "Ada Mercenaries"
+            },
+            {
+              "kind": "exact",
+              "key": "Add"
+            },
+            {
+              "kind": "exact",
+              "key": "Add upgrades"
+            },
+            {
+              "kind": "exact",
+              "key": "Adding item FAILED"
+            },
+            {
+              "kind": "exact",
+              "key": "Adding item OK"
+            },
+            {
+              "kind": "exact",
+              "key": "Adjust Hotkeys"
+            },
+            {
+              "kind": "exact",
+              "key": "All Upgrades"
+            },
+            {
+              "kind": "exact",
+              "key": "Angle Limit"
+            },
+            {
+              "kind": "exact",
+              "key": "Any Menu to Mercenaries"
+            },
+            {
+              "kind": "exact",
+              "key": "Apply even if the ears are not detected"
+            },
+            {
+              "kind": "exact",
+              "key": "Armor"
+            },
+            {
+              "kind": "exact",
+              "key": "Armor Dirty"
+            },
+            {
+              "kind": "exact",
+              "key": "Armor Physics"
+            },
+            {
+              "kind": "exact",
+              "key": "Ashley"
+            },
+            {
+              "kind": "exact",
+              "key": "Auto Blend Motion"
+            },
+            {
+              "kind": "exact",
+              "key": "Auto Parry/Dodge"
+            },
+            {
+              "kind": "exact",
+              "key": "Auto Save on Pro"
+            },
+            {
+              "kind": "exact",
+              "key": "Bear Hat(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Blend Rate"
+            },
+            {
+              "kind": "exact",
+              "key": "Blonde Hair(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Body Armor Dirty"
+            },
+            {
+              "kind": "exact",
+              "key": "Body Physics"
+            },
+            {
+              "kind": "exact",
+              "key": "Boss(Skin)"
+            },
+            {
+              "kind": "exact",
+              "key": "Butterfly on belt(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Calc Mode"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera Aim FOV"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera Always Same Settings"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera Distance Offset"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera Distance Offset while Aiming"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera FOV Offset"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera FOV Offset while Aiming"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera Freeze"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera Normal FOV"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera X-axis Offset"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera X-axis Offset while Aiming"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera Y-axis Offset"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera Y-axis Offset while Aiming"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera Z-axis Offset"
+            },
+            {
+              "kind": "exact",
+              "key": "Camera Z-axis Offset while Aiming"
+            },
+            {
+              "kind": "exact",
+              "key": "Can only be enabled in main menu!"
+            },
+            {
+              "kind": "exact",
+              "key": "Casual"
+            },
+            {
+              "kind": "exact",
+              "key": "Casual Dirty"
+            },
+            {
+              "kind": "exact",
+              "key": "Casual Dirty 1"
+            },
+            {
+              "kind": "exact",
+              "key": "Casual Dirty 2"
+            },
+            {
+              "kind": "exact",
+              "key": "Cat Set(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Character Swap Conflict!"
+            },
+            {
+              "kind": "exact",
+              "key": "Character Swap is Disabled"
+            },
+            {
+              "kind": "exact",
+              "key": "Classic Suit"
+            },
+            {
+              "kind": "exact",
+              "key": "Classic Vest"
+            },
+            {
+              "kind": "exact",
+              "key": "Clear"
+            },
+            {
+              "kind": "exact",
+              "key": "Click and type..."
+            },
+            {
+              "kind": "exact",
+              "key": "Cock Hat...(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Cock hat..."
+            },
+            {
+              "kind": "exact",
+              "key": "Code:"
+            },
+            {
+              "kind": "exact",
+              "key": "Collision"
+            },
+            {
+              "kind": "exact",
+              "key": "Completion Points"
+            },
+            {
+              "kind": "exact",
+              "key": "Conflicting Hooks Detected!"
+            },
+            {
+              "kind": "exact",
+              "key": "Count Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Count Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Countess Set(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Cow"
+            },
+            {
+              "kind": "exact",
+              "key": "Cow Head/Pig Head"
+            },
+            {
+              "kind": "exact",
+              "key": "Cultist"
+            },
+            {
+              "kind": "exact",
+              "key": "Current Combo Count"
+            },
+            {
+              "kind": "exact",
+              "key": "Current Playtime"
+            },
+            {
+              "kind": "exact",
+              "key": "Current Score"
+            },
+            {
+              "kind": "exact",
+              "key": "Cute Bear Earring(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Damage Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Damage Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Damping Freeze Rate"
+            },
+            {
+              "kind": "exact",
+              "key": "Decrease Distance"
+            },
+            {
+              "kind": "exact",
+              "key": "Decrease Points"
+            },
+            {
+              "kind": "exact",
+              "key": "Decrease Value"
+            },
+            {
+              "kind": "exact",
+              "key": "Decrease X"
+            },
+            {
+              "kind": "exact",
+              "key": "Decrease Y"
+            },
+            {
+              "kind": "exact",
+              "key": "Decrease Z"
+            },
+            {
+              "kind": "exact",
+              "key": "Deer Antlers"
+            },
+            {
+              "kind": "exact",
+              "key": "Default"
+            },
+            {
+              "kind": "exact",
+              "key": "Delay Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Delay Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Delete Items..."
+            },
+            {
+              "kind": "exact",
+              "key": "Delete key items"
+            },
+            {
+              "kind": "exact",
+              "key": "Delete recipes/vests"
+            },
+            {
+              "kind": "exact",
+              "key": "Delete treasure"
+            },
+            {
+              "kind": "exact",
+              "key": "Delete weapons and items"
+            },
+            {
+              "kind": "exact",
+              "key": "Difficulty Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Difficulty Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Distance Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Distance Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Do NOT enter Mercenaries with this enabled. It turns itself off once loading finishes."
+            },
+            {
+              "kind": "exact",
+              "key": "Do not Load Additional Resources"
+            },
+            {
+              "kind": "exact",
+              "key": "Down-left corner"
+            },
+            {
+              "kind": "exact",
+              "key": "Down-right corner"
+            },
+            {
+              "kind": "exact",
+              "key": "Dress"
+            },
+            {
+              "kind": "exact",
+              "key": "Dynamic Difficulty Points"
+            },
+            {
+              "kind": "exact",
+              "key": "Dynamic Scaling"
+            },
+            {
+              "kind": "exact",
+              "key": "ENABLE"
+            },
+            {
+              "kind": "exact",
+              "key": "Enabled"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Head/Pig Head Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Head/Pig Head Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Head/Pig Head Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Head/Pig Head Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Head/Pig Head Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Head/Pig Head Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Head/Pig Head One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Head/Pig Head Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Head/Pig Head Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cow Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cultist Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cultist Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cultist Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cultist Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cultist Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cultist Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cultist One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cultist Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Cultist Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy ESP"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Garrador Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Garrador Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Garrador Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Garrador Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Garrador Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Garrador Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Garrador One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Garrador Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Garrador Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Novistador Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Novistador Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Novistador Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Novistador Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Novistador Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Novistador Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Novistador One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Novistador Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Novistador Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Peasant Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Peasant Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Peasant Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Peasant Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Peasant Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Peasant Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Peasant One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Peasant Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Peasant Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Pig Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Pig Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Pig Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Pig Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Pig Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Pig Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Pig One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Pig Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Pig Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Salvador Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Salvador Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Salvador Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Salvador Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Salvador Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Salvador Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Salvador One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Salvador Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Salvador Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Snake Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Snake Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Snake Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Snake Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Snake Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Snake Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Snake One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Snake Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Snake Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Soldier Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Soldier Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Soldier Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Soldier Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Soldier Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Soldier Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Soldier One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Soldier Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Soldier Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Spawner"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Spider Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Spider Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Spider Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Spider Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Spider Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Spider Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Spider One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Spider Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Spider Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Verdugo Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Verdugo Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Verdugo Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Verdugo Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Verdugo Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Verdugo Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Verdugo One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Verdugo Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Verdugo Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Wolf Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Wolf Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Wolf Health Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Wolf Ignore Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Wolf Invisible"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Wolf Move to Player"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Wolf One Hit Kill"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Wolf Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Enemy Wolf Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Exclusive Upgrades"
+            },
+            {
+              "kind": "exact",
+              "key": "Eye Patch"
+            },
+            {
+              "kind": "exact",
+              "key": "FOV Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "FOV Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Face Guard"
+            },
+            {
+              "kind": "exact",
+              "key": "Face Paint Butterfly(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Face mask"
+            },
+            {
+              "kind": "exact",
+              "key": "Find"
+            },
+            {
+              "kind": "exact",
+              "key": "Firing Speed Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Firing Speed Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Fix Enemies for Mercenaries Characters"
+            },
+            {
+              "kind": "exact",
+              "key": "Flight Cap"
+            },
+            {
+              "kind": "exact",
+              "key": "Flight Helmet"
+            },
+            {
+              "kind": "exact",
+              "key": "Foam Mask"
+            },
+            {
+              "kind": "exact",
+              "key": "Freeze Combo Timer"
+            },
+            {
+              "kind": "exact",
+              "key": "Freeze Mayhem Timer"
+            },
+            {
+              "kind": "exact",
+              "key": "Freeze Mercenaries Timer"
+            },
+            {
+              "kind": "exact",
+              "key": "Freeze Pose"
+            },
+            {
+              "kind": "exact",
+              "key": "Freeze Rate"
+            },
+            {
+              "kind": "exact",
+              "key": "Game Clears"
+            },
+            {
+              "kind": "exact",
+              "key": "Game Difficulty"
+            },
+            {
+              "kind": "exact",
+              "key": "Game Rank"
+            },
+            {
+              "kind": "exact",
+              "key": "Game Save Count"
+            },
+            {
+              "kind": "exact",
+              "key": "Game Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Garrador"
+            },
+            {
+              "kind": "exact",
+              "key": "Glasses Lexington"
+            },
+            {
+              "kind": "exact",
+              "key": "Glasses Rectangle(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Glasses Round"
+            },
+            {
+              "kind": "exact",
+              "key": "Glasses Round(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Glasses Square"
+            },
+            {
+              "kind": "exact",
+              "key": "Glasses Wellington"
+            },
+            {
+              "kind": "exact",
+              "key": "Glasses Windsor(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Global Collider Area Limit"
+            },
+            {
+              "kind": "exact",
+              "key": "Gravity Freeze Rate"
+            },
+            {
+              "kind": "exact",
+              "key": "Green Hair(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Group Preset ID"
+            },
+            {
+              "kind": "exact",
+              "key": "Hair Physics"
+            },
+            {
+              "kind": "exact",
+              "key": "Hardcore"
+            },
+            {
+              "kind": "exact",
+              "key": "Head Physics"
+            },
+            {
+              "kind": "exact",
+              "key": "Health Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Health Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Hero"
+            },
+            {
+              "kind": "exact",
+              "key": "Hero Dirty"
+            },
+            {
+              "kind": "exact",
+              "key": "Hide UI"
+            },
+            {
+              "kind": "exact",
+              "key": "Hide/Disable"
+            },
+            {
+              "kind": "exact",
+              "key": "Hotkey is already in use!"
+            },
+            {
+              "kind": "exact",
+              "key": "Hotkeys"
+            },
+            {
+              "kind": "exact",
+              "key": "Hunk Mercenaries"
+            },
+            {
+              "kind": "exact",
+              "key": "Increase Distance"
+            },
+            {
+              "kind": "exact",
+              "key": "Increase Points"
+            },
+            {
+              "kind": "exact",
+              "key": "Increase Value"
+            },
+            {
+              "kind": "exact",
+              "key": "Increase X"
+            },
+            {
+              "kind": "exact",
+              "key": "Increase Y"
+            },
+            {
+              "kind": "exact",
+              "key": "Increase Z"
+            },
+            {
+              "kind": "exact",
+              "key": "Increasing Case Size FAILED"
+            },
+            {
+              "kind": "exact",
+              "key": "Increasing Case Size OK"
+            },
+            {
+              "kind": "exact",
+              "key": "Infinite Durability"
+            },
+            {
+              "kind": "exact",
+              "key": "Infinite Items"
+            },
+            {
+              "kind": "exact",
+              "key": "Infinite Vest"
+            },
+            {
+              "kind": "exact",
+              "key": "Inventory Attache Case Size"
+            },
+            {
+              "kind": "exact",
+              "key": "Iron Helmet"
+            },
+            {
+              "kind": "exact",
+              "key": "Item ESP"
+            },
+            {
+              "kind": "exact",
+              "key": "Item Points"
+            },
+            {
+              "kind": "exact",
+              "key": "Items Crafted"
+            },
+            {
+              "kind": "exact",
+              "key": "Jacket"
+            },
+            {
+              "kind": "exact",
+              "key": "Jacket Dirty"
+            },
+            {
+              "kind": "exact",
+              "key": "Jacket Dirty 1"
+            },
+            {
+              "kind": "exact",
+              "key": "Jacket Dirty 2"
+            },
+            {
+              "kind": "exact",
+              "key": "Jacket Dirty 3"
+            },
+            {
+              "kind": "exact",
+              "key": "Kill Count"
+            },
+            {
+              "kind": "exact",
+              "key": "Killed Count"
+            },
+            {
+              "kind": "exact",
+              "key": "Knitted Hat"
+            },
+            {
+              "kind": "exact",
+              "key": "Krauser Mercenaries"
+            },
+            {
+              "kind": "exact",
+              "key": "Lantern/Lamp Change to Crescent Moon"
+            },
+            {
+              "kind": "exact",
+              "key": "Lantern/Lamp Change to Flashlight"
+            },
+            {
+              "kind": "exact",
+              "key": "Lantern/Lamp Change to Full Moon"
+            },
+            {
+              "kind": "exact",
+              "key": "Lantern/Lamp Change to Star"
+            },
+            {
+              "kind": "exact",
+              "key": "Large"
+            },
+            {
+              "kind": "exact",
+              "key": "Leon & Ashley are not supported in Separate Ways"
+            },
+            {
+              "kind": "exact",
+              "key": "Leon Mercenaries"
+            },
+            {
+              "kind": "exact",
+              "key": "Leon Story"
+            },
+            {
+              "kind": "exact",
+              "key": "Lighting Distance"
+            },
+            {
+              "kind": "exact",
+              "key": "Limit Max Active Enemies to 30"
+            },
+            {
+              "kind": "exact",
+              "key": "Load Inventory for Ashley/Ada/Separate Ways"
+            },
+            {
+              "kind": "exact",
+              "key": "Load Settings"
+            },
+            {
+              "kind": "exact",
+              "key": "Load Slot"
+            },
+            {
+              "kind": "exact",
+              "key": "Load Slot 1"
+            },
+            {
+              "kind": "exact",
+              "key": "Load Slot 2"
+            },
+            {
+              "kind": "exact",
+              "key": "Loads Saved Inventory Items for Ashley/Ada in Leon's Campaign\nAlso loads inventory in Separate Ways for swapped characters"
+            },
+            {
+              "kind": "exact",
+              "key": "Low Kick 1 Hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "Low Kick 2 Hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "Luis Mercenaries"
+            },
+            {
+              "kind": "exact",
+              "key": "Made by:"
+            },
+            {
+              "kind": "exact",
+              "key": "Max Combo Count"
+            },
+            {
+              "kind": "exact",
+              "key": "Max Mayhem Gauge"
+            },
+            {
+              "kind": "exact",
+              "key": "Mercenaries Score"
+            },
+            {
+              "kind": "exact",
+              "key": "Modify Settings"
+            },
+            {
+              "kind": "exact",
+              "key": "Money Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Money Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Money/Lei Spent"
+            },
+            {
+              "kind": "exact",
+              "key": "Motion Freeze Rate"
+            },
+            {
+              "kind": "exact",
+              "key": "No Distance Limit"
+            },
+            {
+              "kind": "exact",
+              "key": "No Iron Sights"
+            },
+            {
+              "kind": "exact",
+              "key": "No Jacket"
+            },
+            {
+              "kind": "exact",
+              "key": "No Jacket Dirty 1"
+            },
+            {
+              "kind": "exact",
+              "key": "No Jacket Dirty 2"
+            },
+            {
+              "kind": "exact",
+              "key": "No Jacket Dirty 3"
+            },
+            {
+              "kind": "exact",
+              "key": "No Jacket Dirty 4"
+            },
+            {
+              "kind": "exact",
+              "key": "No distance limit"
+            },
+            {
+              "kind": "exact",
+              "key": "Noise"
+            },
+            {
+              "kind": "exact",
+              "key": "Notifications"
+            },
+            {
+              "kind": "exact",
+              "key": "Novistador"
+            },
+            {
+              "kind": "exact",
+              "key": "Only for loading a broken STORY save (saved with a Mercenary)."
+            },
+            {
+              "kind": "exact",
+              "key": "Open Bonus Items"
+            },
+            {
+              "kind": "exact",
+              "key": "Oversized Glasses(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Partner Health"
+            },
+            {
+              "kind": "exact",
+              "key": "Partner Invincibility"
+            },
+            {
+              "kind": "exact",
+              "key": "Partner Outfit Swap"
+            },
+            {
+              "kind": "exact",
+              "key": "Partner Size"
+            },
+            {
+              "kind": "exact",
+              "key": "Partner Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Partner Teleport"
+            },
+            {
+              "kind": "exact",
+              "key": "Peasant"
+            },
+            {
+              "kind": "exact",
+              "key": "Pesetas"
+            },
+            {
+              "kind": "exact",
+              "key": "Pesetas Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Pesetas Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Physics Settings"
+            },
+            {
+              "kind": "exact",
+              "key": "Pig"
+            },
+            {
+              "kind": "exact",
+              "key": "Pinstripe"
+            },
+            {
+              "kind": "exact",
+              "key": "Pinstripe Dirty 1"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Accessories"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Change Outfit Anywhere"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Character Swap"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Crosshair No Spread"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Damage"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Firing Delay/Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Flashlight"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Freeze X"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Freeze Y"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Freeze Z"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Health"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Hide Holstered Weapons"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Infinite Ammo"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Infinite Resources"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Invincibility"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Mayhem"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Melee On Demand"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Money/Lei"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Never Dirty"
+            },
+            {
+              "kind": "exact",
+              "key": "Player No Recoil"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Prone"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Received Damage Modifier"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Reduce Recoil"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Reload Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Reloading Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Run Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Scale"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Shooting Delay"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Size"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Sprint Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Walk Speed"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Wallhack"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Wet Value"
+            },
+            {
+              "kind": "exact",
+              "key": "Player X Axis"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Y Axis"
+            },
+            {
+              "kind": "exact",
+              "key": "Player Z Axis"
+            },
+            {
+              "kind": "exact",
+              "key": "Playing as Leon or Ashley will work,\nplaying as any mercenary character will break the game.\nClick \"Save Settings\" after enabling this option and Restart the game\nif this was not enabled prior to enabling the character swap"
+            },
+            {
+              "kind": "exact",
+              "key": "Points Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Points Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Preset ID"
+            },
+            {
+              "kind": "exact",
+              "key": "Press CTRL or the button you assigned in the game to activate\nMayhem any time with Mercenaries Characters\nEnable in main menu before your playthrough."
+            },
+            {
+              "kind": "exact",
+              "key": "Professional"
+            },
+            {
+              "kind": "exact",
+              "key": "RE4R Cat Ears Reload Fix"
+            },
+            {
+              "kind": "exact",
+              "key": "RE4R Merc Save Fix"
+            },
+            {
+              "kind": "exact",
+              "key": "RE4R Partner Crash Guard"
+            },
+            {
+              "kind": "exact",
+              "key": "RPD"
+            },
+            {
+              "kind": "exact",
+              "key": "RPD Dirty"
+            },
+            {
+              "kind": "exact",
+              "key": "Randomize"
+            },
+            {
+              "kind": "exact",
+              "key": "Rank Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Rank Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Red Hair(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Reload Speed Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Reload Speed Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Remove"
+            },
+            {
+              "kind": "exact",
+              "key": "Remove All Weapons/Items"
+            },
+            {
+              "kind": "exact",
+              "key": "Remove Weapons/Items"
+            },
+            {
+              "kind": "exact",
+              "key": "Removing all items FAILED"
+            },
+            {
+              "kind": "exact",
+              "key": "Removing all items OK"
+            },
+            {
+              "kind": "exact",
+              "key": "Removing item FAILED"
+            },
+            {
+              "kind": "exact",
+              "key": "Removing item OK"
+            },
+            {
+              "kind": "exact",
+              "key": "Repair story save even if the campaign is not detected"
+            },
+            {
+              "kind": "exact",
+              "key": "Resident Evil 4 Remake Ultimate Trainer"
+            },
+            {
+              "kind": "exact",
+              "key": "Resident Evil 4 Remake Ultimate Trainer by Raz0r & Dante"
+            },
+            {
+              "kind": "exact",
+              "key": "Resident Evil 4 Remake Ultimate Trainer by Raz0r & Dante  1. 4. 2"
+            },
+            {
+              "kind": "exact",
+              "key": "Romantic"
+            },
+            {
+              "kind": "exact",
+              "key": "Romantic Dirty 1"
+            },
+            {
+              "kind": "exact",
+              "key": "Romantic Dirty 2"
+            },
+            {
+              "kind": "exact",
+              "key": "Round Kick 1 Hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "Round Kick 2 Hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "Round Kick 3 Hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "Round Kick 4 Hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "Salvador"
+            },
+            {
+              "kind": "exact",
+              "key": "Save Current Position"
+            },
+            {
+              "kind": "exact",
+              "key": "Save Game On Demand/Any Time"
+            },
+            {
+              "kind": "exact",
+              "key": "Save Settings"
+            },
+            {
+              "kind": "exact",
+              "key": "Save Slot"
+            },
+            {
+              "kind": "exact",
+              "key": "Save Slot 1"
+            },
+            {
+              "kind": "exact",
+              "key": "Save Slot 2"
+            },
+            {
+              "kind": "exact",
+              "key": "Scale Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Scale Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Score Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Score Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Shadow Coarseness/Roughness"
+            },
+            {
+              "kind": "exact",
+              "key": "Shop Assortment Unlock"
+            },
+            {
+              "kind": "exact",
+              "key": "Shop CP Points"
+            },
+            {
+              "kind": "exact",
+              "key": "Shop Recipe Swap To Ammo"
+            },
+            {
+              "kind": "exact",
+              "key": "Show Loot Items Only"
+            },
+            {
+              "kind": "exact",
+              "key": "Show Medallions/Castellans/Files/Chests/Boxes/Traps Only"
+            },
+            {
+              "kind": "exact",
+              "key": "Show damage"
+            },
+            {
+              "kind": "exact",
+              "key": "Show distance in meters"
+            },
+            {
+              "kind": "exact",
+              "key": "Show health bars"
+            },
+            {
+              "kind": "exact",
+              "key": "Show health points"
+            },
+            {
+              "kind": "exact",
+              "key": "Size Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Size Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Skip Cutscenes"
+            },
+            {
+              "kind": "exact",
+              "key": "Skull Mask"
+            },
+            {
+              "kind": "exact",
+              "key": "Small"
+            },
+            {
+              "kind": "exact",
+              "key": "Snake"
+            },
+            {
+              "kind": "exact",
+              "key": "Soldier"
+            },
+            {
+              "kind": "exact",
+              "key": "Sounds"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Ashley"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Continuously"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Cow"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Cowhead/Pighead"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Cultist"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Frequency"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Garrador"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Luis"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Missing Partner"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Novistador"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Peasant"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Pig"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Salvador"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Snake"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Soldier"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Spider"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Verdugo"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn Wolf"
+            },
+            {
+              "kind": "exact",
+              "key": "Spawn/Start or Stop Spawning"
+            },
+            {
+              "kind": "exact",
+              "key": "Special 1 Hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "Special 2 Hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "Special 3 Hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "Special 4 Hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "Specific Type"
+            },
+            {
+              "kind": "exact",
+              "key": "Speed Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Speed Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Spider"
+            },
+            {
+              "kind": "exact",
+              "key": "Spinels"
+            },
+            {
+              "kind": "exact",
+              "key": "Spinels Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Spinels Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Spring Freeze Rate"
+            },
+            {
+              "kind": "exact",
+              "key": "Stabilie Num"
+            },
+            {
+              "kind": "exact",
+              "key": "Standard"
+            },
+            {
+              "kind": "exact",
+              "key": "Start Spawn"
+            },
+            {
+              "kind": "exact",
+              "key": "Step Frame"
+            },
+            {
+              "kind": "exact",
+              "key": "Stop Spawn"
+            },
+            {
+              "kind": "exact",
+              "key": "Straight Kick 1 Hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "Straight Kick 2 Hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "Sub Reduce Distance"
+            },
+            {
+              "kind": "exact",
+              "key": "Sunglasses Browline(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Sunglasses Cat Eye"
+            },
+            {
+              "kind": "exact",
+              "key": "Sunglasses Frameless"
+            },
+            {
+              "kind": "exact",
+              "key": "Sunglasses Round"
+            },
+            {
+              "kind": "exact",
+              "key": "Sunglasses Sporty"
+            },
+            {
+              "kind": "exact",
+              "key": "Sunglasses Windsor(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Super Undercover"
+            },
+            {
+              "kind": "exact",
+              "key": "Surgical Mask"
+            },
+            {
+              "kind": "exact",
+              "key": "Swap Mercenaries (_MC) weapons for Leon's in the story"
+            },
+            {
+              "kind": "exact",
+              "key": "This feature is not precise. Freezing it will break the game"
+            },
+            {
+              "kind": "exact",
+              "key": "Time Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Time Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Time Left"
+            },
+            {
+              "kind": "exact",
+              "key": "Time Spent"
+            },
+            {
+              "kind": "exact",
+              "key": "Times Killed"
+            },
+            {
+              "kind": "exact",
+              "key": "Total Playtime"
+            },
+            {
+              "kind": "exact",
+              "key": "Total Playtime Overlay"
+            },
+            {
+              "kind": "exact",
+              "key": "Undercover(RE2)"
+            },
+            {
+              "kind": "exact",
+              "key": "Unlock Extra Content Shop Contents"
+            },
+            {
+              "kind": "exact",
+              "key": "Up-left corner"
+            },
+            {
+              "kind": "exact",
+              "key": "Up-right corner"
+            },
+            {
+              "kind": "exact",
+              "key": "Update Interval"
+            },
+            {
+              "kind": "exact",
+              "key": "Use Last Saved Position"
+            },
+            {
+              "kind": "exact",
+              "key": "Use Player Position"
+            },
+            {
+              "kind": "exact",
+              "key": "Use Separate Window"
+            },
+            {
+              "kind": "exact",
+              "key": "Uses Enemies from Mercenaries to fix Hunk's Neck Breaker and other melee/grabs for Mercenaries characters."
+            },
+            {
+              "kind": "exact",
+              "key": "Verdugo"
+            },
+            {
+              "kind": "exact",
+              "key": "Very Fast"
+            },
+            {
+              "kind": "exact",
+              "key": "Very Large"
+            },
+            {
+              "kind": "exact",
+              "key": "Very Slow"
+            },
+            {
+              "kind": "exact",
+              "key": "Villain"
+            },
+            {
+              "kind": "exact",
+              "key": "Villain Dirty"
+            },
+            {
+              "kind": "exact",
+              "key": "Virtual Floor"
+            },
+            {
+              "kind": "exact",
+              "key": "Virtual Ground Target Height"
+            },
+            {
+              "kind": "exact",
+              "key": "Wesker Mercenaries"
+            },
+            {
+              "kind": "exact",
+              "key": "Wetness Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Wetness Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Wolf"
+            },
+            {
+              "kind": "exact",
+              "key": "Wolf Set(Ada)"
+            },
+            {
+              "kind": "exact",
+              "key": "Wolf Tail"
+            },
+            {
+              "kind": "exact",
+              "key": "X Axis Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "X Axis Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "X Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "X Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Y Axis Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Y Axis Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Y Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Y Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Z Axis Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Z Axis Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "Z Decrease"
+            },
+            {
+              "kind": "exact",
+              "key": "Z Increase"
+            },
+            {
+              "kind": "exact",
+              "key": "[ALL ENEMIES]"
+            },
+            {
+              "kind": "exact",
+              "key": "[CAMERA]"
+            },
+            {
+              "kind": "exact",
+              "key": "[DEVELOPER]"
+            },
+            {
+              "kind": "exact",
+              "key": "[INVENTORY]"
+            },
+            {
+              "kind": "exact",
+              "key": "[MERCENARIES]"
+            },
+            {
+              "kind": "exact",
+              "key": "[MISC]"
+            },
+            {
+              "kind": "exact",
+              "key": "[PARTNER]"
+            },
+            {
+              "kind": "exact",
+              "key": "[PLAYER]"
+            },
+            {
+              "kind": "exact",
+              "key": "[STATISTICS]"
+            },
+            {
+              "kind": "exact",
+              "key": "hotkey"
+            },
+            {
+              "kind": "exact",
+              "key": "is DISABLED"
+            },
+            {
+              "kind": "exact",
+              "key": "is ENABLED"
+            }
+          ],
+          "audited_ui_texts": 499,
+          "matched_ui_texts": 499,
+          "added_direct_labels": 482,
+          "hook_evidence": [
+            {
+              "file": "reframework/plugins/re4r_ultimate_trainer.dll",
+              "offset": "0x558440; 0x55abd0; 0x4c5052",
+              "chain": "静态提取的内嵌Lua：GUI.initialize将__imgui赋值为宿主imgui；re.on_draw_ui调用GUI.draw；控件以__imgui.checkbox(self.name, ...)等绘制英文表；宿主ImGui进入现有RenderText翻译入口。"
+            },
+            {
+              "file": "reframework/plugins/re4r_ultimate_trainer.dll",
+              "offset": "0x8fd398; 0x905b04; 0x907aae",
+              "chain": "Single DLL内嵌三项修复脚本经load加载并注册re.on_draw_ui，固定菜单调用宿主imgui.tree_node/checkbox/text；没有修改原插件或脚本。"
+            },
+            {
+              "file": "reframework/plugins/re4r_ultimate_trainer.dll",
+              "offset": "0x4a6500; 0x4a6538; 0x558440",
+              "chain": "固定主标题位于英文表；主界面使用string.format(\"%s  %s\", LabelMain, TitleVersion)，同时补充说明文件中的完整作者署名与该版本的组合标题。组合标题未经游戏内验证。"
+            },
+            {
+              "file": "reframework/plugins/re4r_ultimate_trainer.dll",
+              "offset": "0x4ad530-0x4ad760; 0x4bfa50-0x4bfad0",
+              "chain": "原包含Enemy {:s} Scale等9种显示格式及Peasant等13种敌人名称；将这些有限组合展开为精确词条，保持原显示标识和回调不变；组合菜单未经游戏内验证。"
+            }
+          ],
+          "source_review_status": "embedded_lua_and_string_table_reviewed",
+          "source_checked_at": "2026-12-11",
+          "added_derived_labels": 119,
+          "derived_ui_texts": 119
         }
       ],
       "ranking_url": "https://www.nexusmods.com/games/residentevil42023/mods?sort=endorsements&timeRange=allTime",
@@ -52114,14 +54636,14 @@
   "dictionary_counts": {
     "original_exact_preserved": 3694,
     "original_hash_preserved": 3302,
-    "new_exact": 6145,
+    "new_exact": 6746,
     "new_hash": 2,
-    "loaded_exact": 9839,
+    "loaded_exact": 10440,
     "loaded_hash": 3304,
-    "generated_pairs_roundtrip": 9839,
+    "generated_pairs_roundtrip": 10440,
     "generated_hash_roundtrip": 3304
   },
   "initial_batch_dictionary_entries": 742,
-  "new_dictionary_entries": 6147,
+  "new_dictionary_entries": 6748,
   "collection_status": "paused_by_user"
 }
