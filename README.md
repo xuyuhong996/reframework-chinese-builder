@@ -44,22 +44,22 @@ REFramework 的原作者项目为 [praydog/REFramework](https://github.com/prayd
 
 ## 已收录汉化库的 Mod
 
-当前记录 **274 个**依赖 REFramework、且已有界面英文能由本前置词库匹配的设置模组。清单逐项维护名称、N 网原链接、核对来源／版本和词库范围。
+当前记录 **316 个**依赖 REFramework、且已有界面英文能由本前置词库匹配的设置模组。清单逐项维护名称、N 网原链接、核对来源／版本和词库范围。
 
 **[查看模组名称、N 网链接、版本与汉化范围](docs/mod-support.md)** · [查看结构化记录](mod-support.json)
 
 | 游戏 | 已记录的设置模组 | 词库状态 | 游戏内验证 |
 | --- | --- | --- | --- |
-| [怪物猎人：荒野](docs/mod-support.md#monsterhunterwilds) | 50 个 | 菜单与提示部分收录 | 待验证 |
+| [怪物猎人：荒野](docs/mod-support.md#monsterhunterwilds) | 63 个 | 菜单与提示部分收录 | 待验证 |
 | [街头霸王 6](docs/mod-support.md#streetfighter6) | 6 个 | 菜单与提示部分收录 | 待验证 |
-| [生化危机 4 重制版](docs/mod-support.md#residentevil42023) | 25 个 | 菜单与提示部分收录 | 待验证 |
-| [生化危机：安魂曲](docs/mod-support.md#residentevilrequiem) | 8 个 | 菜单与提示部分收录 | 待验证 |
-| [怪物猎人：崛起](docs/mod-support.md#monsterhunterrise) | 50 个 | 菜单与提示部分收录 | 待验证 |
-| [龙之信条 2](docs/mod-support.md#dragonsdogma2) | 23 个 | 菜单与提示部分收录 | 待验证 |
+| [生化危机 4 重制版](docs/mod-support.md#residentevil42023) | 26 个 | 菜单与提示部分收录 | 待验证 |
+| [生化危机：安魂曲](docs/mod-support.md#residentevilrequiem) | 16 个 | 菜单与提示部分收录 | 待验证 |
+| [怪物猎人：崛起](docs/mod-support.md#monsterhunterrise) | 57 个 | 菜单与提示部分收录 | 待验证 |
+| [龙之信条 2](docs/mod-support.md#dragonsdogma2) | 35 个 | 菜单与提示部分收录 | 待验证 |
 | [鬼泣 5](docs/mod-support.md#devilmaycry5) | 9 个 | 菜单与提示部分收录 | 待验证 |
 | [生化危机 2 重制版](docs/mod-support.md#residentevil22019) | 10 个 | 菜单与提示部分收录 | 待验证 |
 | [生化危机 3 重制版](docs/mod-support.md#residentevil32020) | 4 个 | 菜单与提示部分收录 | 待验证 |
-| [生化危机 8：村庄](docs/mod-support.md#residentevilvillage) | 3 个 | 菜单与提示部分收录 | 待验证 |
+| [生化危机 8：村庄](docs/mod-support.md#residentevilvillage) | 4 个 | 菜单与提示部分收录 | 待验证 |
 | [生化危机 7](docs/mod-support.md#residentevil7) | 13 个 | 菜单与提示部分收录 | 待验证 |
 | [怪物猎人物语 3](docs/mod-support.md#monsterhunterstories3twistedreflection) | 28 个 | 菜单与提示部分收录 | 待验证 |
 | [鬼武者：剑之道](docs/mod-support.md#onimushawayofthesword) | 37 个 | 菜单与提示部分收录 | 待验证 |
