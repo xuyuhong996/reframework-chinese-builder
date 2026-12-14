@@ -347,7 +347,7 @@
           "rank": 4,
           "sha256": "a1cc64df7e2e2e662db002ac4977787f40fde47858a793efc49c3e957d0a1e2b",
           "version": "1.35",
-          "scope": "身体滑块、预设与依赖兼容提示，头盔与发型调整、材质加载提示",
+          "scope": "身体滑块、预设、依赖兼容提示、防具套装、头盔与发型调整、材质加载提示",
           "dictionary_status": "partial",
           "source_checked": true,
           "game_verified": false,
@@ -6688,7 +6688,7 @@
           "rank": 8,
           "sha256": "16acaeb99ae8fd1764ce63d7307065dd336c94e41913fb139e24dc17d7fdedff",
           "version": "1.14",
-          "scope": "面板配置菜单的布局、颜色、字体与状态筛选",
+          "scope": "面板布局、颜色、字体、状态筛选、技能统计表头与各类伤害的配色",
           "dictionary_status": "partial",
           "source_checked": true,
           "game_verified": false,
@@ -7630,10 +7630,98 @@
             {
               "kind": "exact",
               "key": "valid character"
+            },
+            {
+              "kind": "exact",
+              "key": "Flayer"
+            },
+            {
+              "kind": "exact",
+              "key": "Flayer.Dmg"
+            },
+            {
+              "kind": "exact",
+              "key": "F.Dmg%"
+            },
+            {
+              "kind": "exact",
+              "key": "Flayer%"
+            },
+            {
+              "kind": "exact",
+              "key": "Whiteflame"
+            },
+            {
+              "kind": "exact",
+              "key": "Whiteflame%"
+            },
+            {
+              "kind": "exact",
+              "key": "CE.Dmg"
+            },
+            {
+              "kind": "exact",
+              "key": "CE.Dmg.Party%"
+            },
+            {
+              "kind": "exact",
+              "key": "CE.Dmg.%"
+            },
+            {
+              "kind": "exact",
+              "key": "Conv.E"
+            },
+            {
+              "kind": "exact",
+              "key": "Conv.E%"
+            },
+            {
+              "kind": "exact",
+              "key": "CritCount"
+            },
+            {
+              "kind": "exact",
+              "key": "Crit%"
+            },
+            {
+              "kind": "exact",
+              "key": "NegCrit"
+            },
+            {
+              "kind": "exact",
+              "key": "NegCrit%"
+            },
+            {
+              "kind": "exact",
+              "key": "Physical Color"
+            },
+            {
+              "kind": "exact",
+              "key": "Elemental Color"
+            },
+            {
+              "kind": "exact",
+              "key": "Fixed Color"
+            },
+            {
+              "kind": "exact",
+              "key": "Poison Color"
+            },
+            {
+              "kind": "exact",
+              "key": "Blast Color"
+            },
+            {
+              "kind": "exact",
+              "key": "Flayer Color"
+            },
+            {
+              "kind": "exact",
+              "key": "Whiteflame Color"
             }
           ],
-          "audited_ui_texts": 233,
-          "matched_ui_texts": 233,
+          "audited_ui_texts": 255,
+          "matched_ui_texts": 255,
           "source_commit": null,
           "source_repository": null,
           "built_in_chinese": false,
@@ -7649,9 +7737,20 @@
               "file": "MHWilds Overlay/reframework/autorun/mhwilds_overlay/boss/conf.lua",
               "line": 749,
               "chain": "REFramework Lua回调/同包UI模块 → imgui.button( → 宿主ImGui TextEx/RenderText → 当前前置翻译入口"
+            },
+            {
+              "file": "MHWilds Overlay/reframework/autorun/mhwilds_overlay/dps_table/conf.lua",
+              "line": 575,
+              "chain": "REFramework Lua → SpecialDamageColors → imgui.color_picker → 宿主 ImGui → translateText"
+            },
+            {
+              "file": "MHWilds Overlay/reframework/autorun/mhwilds_overlay/dps_table/conf.lua",
+              "line": 619,
+              "chain": "REFramework Lua → 默认统计列名 → imgui.text → 宿主 ImGui → translateText"
             }
           ],
-          "source_review_status": "reviewed_existing_scope"
+          "source_review_status": "reviewed_existing_scope",
+          "added_derived_labels": 7
         },
         {
           "id": 141,
@@ -10878,10 +10977,14 @@
             {
               "kind": "exact",
               "key": "Xu Wu's Vigor (*)"
+            },
+            {
+              "kind": "exact",
+              "key": "Skills (*)"
             }
           ],
-          "audited_ui_texts": 264,
-          "matched_ui_texts": 264,
+          "audited_ui_texts": 265,
+          "matched_ui_texts": 265,
           "source_commit": "13b96b6fbd1b0b2203aa10daedbe1a3a8ab396d5",
           "source_repository": "https://github.com/Bimmr/MHWS-Buffer",
           "requires_reframework": true,
@@ -10901,6 +11004,11 @@
               "file": "autorun/Buffer/Modules/Bow.lua",
               "line": 143,
               "chain": "REFramework Lua → Language.get → imgui.checkbox → 宿主 ImGui → translateText"
+            },
+            {
+              "file": "autorun/Buffer/Misc/BindingsHelper.lua",
+              "line": 267,
+              "chain": "REFramework Lua → 语言包 skills.title → imgui.begin_menu → 宿主 ImGui → translateText"
             }
           ],
           "source_review_status": "reviewed_existing_scope"
@@ -13418,7 +13526,7 @@
           "id": 3958,
           "name": "DLC Quest Clear Filter",
           "url": "https://www.nexusmods.com/monsterhunterwilds/mods/3958",
-          "scope": "追加任务筛选开关、接待员和加工店人物分类",
+          "scope": "追加任务筛选开关、编辑者与加工商的人物分类",
           "source_type": "author_github_commit",
           "version_kind": "github_commit",
           "version": "git:a2d7e2f2b15a69183370c847547c7a80cb11a08a",
@@ -13849,10 +13957,14 @@
             {
               "kind": "exact",
               "key": "Skill Uptime Tracker: MV x HZV (up/total)"
+            },
+            {
+              "kind": "exact",
+              "key": "Uptime"
             }
           ],
-          "audited_ui_texts": 53,
-          "matched_ui_texts": 53
+          "audited_ui_texts": 54,
+          "matched_ui_texts": 54
         },
         {
           "id": 2997,
@@ -15334,10 +15446,14 @@
             {
               "kind": "exact",
               "key": "My Hunt Report [load error]"
+            },
+            {
+              "kind": "exact",
+              "key": "Flayer"
             }
           ],
-          "audited_ui_texts": 109,
-          "matched_ui_texts": 109
+          "audited_ui_texts": 110,
+          "matched_ui_texts": 110
         },
         {
           "id": 2522,
@@ -28835,10 +28951,14 @@
             {
               "kind": "exact",
               "key": "Lens distortion"
+            },
+            {
+              "kind": "exact",
+              "key": "Sharpening"
             }
           ],
-          "audited_ui_texts": 51,
-          "matched_ui_texts": 51
+          "audited_ui_texts": 52,
+          "matched_ui_texts": 52
         },
         {
           "id": 1015,
@@ -31937,7 +32057,7 @@
           "rank": 47,
           "sha256": "dbede263fc455057af38ce4b8a2cd22c0d4f5de1d7382f74b985910aef2d4266",
           "url": "https://www.nexusmods.com/monsterhunterrise/mods/63",
-          "scope": "鬼火鸟召唤、数量、状态与按键设置，虹鬼火鸟按钮",
+          "scope": "鬼火鸟召唤、数量、状态与按键设置，含虹色鬼火鸟按钮",
           "version": "0.0.1.0",
           "version_kind": "file",
           "built_in_chinese": null,
@@ -67388,14 +67508,14 @@
   "dictionary_counts": {
     "original_exact_preserved": 3694,
     "original_hash_preserved": 3302,
-    "new_exact": 8951,
+    "new_exact": 8959,
     "new_hash": 2,
-    "loaded_exact": 12645,
+    "loaded_exact": 12653,
     "loaded_hash": 3304,
-    "generated_pairs_roundtrip": 12645,
+    "generated_pairs_roundtrip": 12653,
     "generated_hash_roundtrip": 3304
   },
   "initial_batch_dictionary_entries": 742,
-  "new_dictionary_entries": 8953,
+  "new_dictionary_entries": 8961,
   "collection_status": "partial"
 }

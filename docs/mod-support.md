@@ -17,9 +17,9 @@
 | 模组（点击前往 N 网） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
 | [CatLib](https://www.nexusmods.com/monsterhunterwilds/mods/65) | 附件 1.14.0 | 公共配置菜单的文字样式、颜色、背景和布局 | 部分词条已收录；游戏内待验证 |
-| [Female Body Sliders](https://www.nexusmods.com/monsterhunterwilds/mods/2) | 附件 1.35 | 身体滑块、预设与依赖兼容提示，头盔与发型调整、材质加载提示 | 部分词条已收录；游戏内待验证 |
+| [Female Body Sliders](https://www.nexusmods.com/monsterhunterwilds/mods/2) | 附件 1.35 | 身体滑块、预设、依赖兼容提示、防具套装、头盔与发型调整、材质加载提示 | 部分词条已收录；游戏内待验证 |
 | [Artian Editor](https://www.nexusmods.com/monsterhunterwilds/mods/196) | 附件 2.3.0 | 武器加成、属性类型与强化选项 | 部分词条已收录；游戏内待验证 |
-| [MHWilds Overlay](https://www.nexusmods.com/monsterhunterwilds/mods/81) | 附件 1.14 | 面板配置菜单的布局、颜色、字体与状态筛选 | 部分词条已收录；游戏内待验证 |
+| [MHWilds Overlay](https://www.nexusmods.com/monsterhunterwilds/mods/81) | 附件 1.14 | 面板布局、颜色、字体、状态筛选、技能统计表头与各类伤害的配色 | 部分词条已收录；游戏内待验证 |
 | [Persistent Buff Glow Removal](https://www.nexusmods.com/monsterhunterwilds/mods/141) | 附件 2.0.3 | 增益发光的隐藏、减弱与技能范围设置 | 部分词条已收录；游戏内待验证 |
 | [Disable Post-Processing Effects](https://www.nexusmods.com/monsterhunterwilds/mods/221) | 附件 2.1.0 | 抗锯齿、曝光等后期画面效果设置，含版本号的菜单入口 | 部分词条已收录；游戏内待验证 |
 | [Auto Item Pouch Restock](https://www.nexusmods.com/monsterhunterwilds/mods/38) | 附件 1.6 | 自动补充道具袋的设置入口与语言选项 | 部分词条已收录；游戏内待验证 |
@@ -68,7 +68,7 @@
 | [Enhanced Damage Numbers](https://www.nexusmods.com/monsterhunterwilds/mods/262) | 附件 1.6 | 伤害数字的颜色、语言、背景与布局设置 | 部分词条已收录；游戏内待验证 |
 | [Smart Camp Picker](https://www.nexusmods.com/monsterhunterwilds/mods/4036) | 关联源码 `dc334347`（不等同于附件版本） | 智能营地选择菜单与启用开关 | 部分词条已收录；游戏内待验证 |
 | [Event Quest Clear Mark](https://www.nexusmods.com/monsterhunterwilds/mods/3952) | 关联源码 `02bf7e5f`（不等同于附件版本） | 活动任务完成标记菜单与启用开关 | 部分词条已收录；游戏内待验证 |
-| [DLC Quest Clear Filter](https://www.nexusmods.com/monsterhunterwilds/mods/3958) | 关联源码 `a2d7e2f2`（不等同于附件版本） | 追加任务筛选开关、接待员和加工店人物分类 | 部分词条已收录；游戏内待验证 |
+| [DLC Quest Clear Filter](https://www.nexusmods.com/monsterhunterwilds/mods/3958) | 关联源码 `a2d7e2f2`（不等同于附件版本） | 追加任务筛选开关、编辑者与加工商的人物分类 | 部分词条已收录；游戏内待验证 |
 | [Better Hunter Highlights](https://www.nexusmods.com/monsterhunterwilds/mods/2561) | 关联源码 `ad217e89`（不等同于附件版本） | 狩猎亮点、奖项列表、伤害数字与记录选项 | 部分词条已收录；游戏内待验证 |
 | [Skill Uptime Tracker](https://www.nexusmods.com/monsterhunterwilds/mods/3249) | 关联源码 `ad217e89`（不等同于附件版本） | 技能覆盖率、道具增益、动作伤害、统计方式和表格显示 | 部分词条已收录；游戏内待验证 |
 | [Hide Weapon in Armor Preview](https://www.nexusmods.com/monsterhunterwilds/mods/2997) | 关联源码 `8d5bfea2`（不等同于附件版本） | 防具预览时隐藏武器的菜单与开关 | 部分词条已收录；游戏内待验证 |
@@ -242,7 +242,7 @@
 | [Infinite Consumables](https://www.nexusmods.com/monsterhunterrise/mods/97) | 附件 1.2.2 | 消耗品无限使用设置 | 部分词条已收录；游戏内待验证 |
 | [Auto Cohoot Nest](https://www.nexusmods.com/monsterhunterrise/mods/1155) | 附件 2.0.2 | 福木兔巢自动收集与库存阈值设置 | 部分词条已收录；游戏内待验证 |
 | [Adjustable UI Scale](https://www.nexusmods.com/monsterhunterrise/mods/207) | 附件 3.3 | 界面缩放、锚点、位置与元素选择 | 部分词条已收录；游戏内待验证 |
-| [Spiribird Summoner](https://www.nexusmods.com/monsterhunterrise/mods/63) | 附件 0.0.1.0 | 鬼火鸟召唤、数量、状态与按键设置，虹鬼火鸟按钮 | 部分词条已收录；游戏内待验证 |
+| [Spiribird Summoner](https://www.nexusmods.com/monsterhunterrise/mods/63) | 附件 0.0.1.0 | 鬼火鸟召唤、数量、状态与按键设置，含虹色鬼火鸟按钮 | 部分词条已收录；游戏内待验证 |
 | [Infinite Wirebugs](https://www.nexusmods.com/monsterhunterrise/mods/120) | 附件 1.5 | 无限翔虫的启用设置 | 部分词条已收录；游戏内待验证 |
 | [Sharpness Modifier (Reupload)](https://www.nexusmods.com/monsterhunterrise/mods/172) | 附件 1.3 | 斩味倍率、启动状态与联机使用设置 | 部分词条已收录；游戏内待验证 |
 | [Buffer](https://www.nexusmods.com/monsterhunterrise/mods/685) | 附件 3.1.2 | Buffer 菜单、快捷键、角色状态与武器增益设置中的部分固定文字 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
