@@ -172,7 +172,7 @@ def renderSummary(catalog):
     rows = [
         f"当前记录 **{total} 个**依赖 REFramework、且已有界面英文能由本前置词库匹配的设置模组。清单逐项维护名称、N 网原链接、核对来源／版本和词库范围。",
         "",
-        "**[查看模组名称、N 网链接、版本与汉化范围](docs/mod-support.md)** · [查看结构化记录](mod-support.json)",
+        "**[查看 N 网编号、模组名称、链接、版本与汉化范围](docs/mod-support.md)** · [查看结构化记录](mod-support.json)",
         "",
         "| 游戏 | 已记录的设置模组 | 词库状态 | 游戏内验证 |",
         "| --- | --- | --- | --- |",
@@ -204,12 +204,12 @@ def renderGameDetails(game):
         [
             f"当前收录 **{len(mods)} 个**。以下记录为本次核对的来源快照，排名与版本可能变化。",
             "",
-            "| 模组（点击前往 N 网） | 核对来源／版本 | 本次核对的词库范围 | 状态 |",
+            "| N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |",
             "| --- | --- | --- | --- |",
         ]
     )
     for mod in mods:
-        name = f"[{tableText(mod['name'])}]({mod['url']})"
+        name = f"[#{mod['id']} {tableText(mod['name'])}]({mod['url']})"
         rows.append(f"| {name} | {versionText(mod)} | {tableText(mod['scope'])} | {statusText(mod)} |")
     return rows + [""] + renderExclusions(game)
 

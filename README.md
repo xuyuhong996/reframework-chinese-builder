@@ -46,7 +46,7 @@ REFramework 的原作者项目为 [praydog/REFramework](https://github.com/prayd
 
 当前记录 **316 个**依赖 REFramework、且已有界面英文能由本前置词库匹配的设置模组。清单逐项维护名称、N 网原链接、核对来源／版本和词库范围。
 
-**[查看模组名称、N 网链接、版本与汉化范围](docs/mod-support.md)** · [查看结构化记录](mod-support.json)
+**[查看 N 网编号、模组名称、链接、版本与汉化范围](docs/mod-support.md)** · [查看结构化记录](mod-support.json)
 
 | 游戏 | 已记录的设置模组 | 词库状态 | 游戏内验证 |
 | --- | --- | --- | --- |
