@@ -44,27 +44,27 @@
 
 ## 已收录汉化库的 Mod
 
-当前记录 **393 个**依赖 REFramework、且已有界面英文能由本前置词库匹配的设置模组。清单逐项维护名称、N 网原链接、核对来源／版本和词库范围。
+当前记录 **424 个**依赖 REFramework、且已有界面英文能由本前置词库匹配的设置模组。清单逐项维护名称、N 网原链接、核对来源／版本和词库范围。
 
 **[查看 N 网编号、模组名称、链接、版本与汉化范围](docs/mod-support.md)** · [查看结构化记录](mod-support.json)
 
 | 游戏 | 已记录的设置模组 | 词库状态 | 游戏内验证 |
 | --- | --- | --- | --- |
-| [怪物猎人：荒野](docs/mod-support.md#monsterhunterwilds) | 68 个 | 菜单与提示部分收录 | 待验证 |
-| [街头霸王 6](docs/mod-support.md#streetfighter6) | 11 个 | 菜单与提示部分收录 | 待验证 |
-| [生化危机 4 重制版](docs/mod-support.md#residentevil42023) | 31 个 | 菜单与提示部分收录 | 待验证 |
-| [生化危机：安魂曲](docs/mod-support.md#residentevilrequiem) | 21 个 | 菜单与提示部分收录 | 待验证 |
-| [怪物猎人：崛起](docs/mod-support.md#monsterhunterrise) | 62 个 | 菜单与提示部分收录 | 待验证 |
-| [龙之信条 2](docs/mod-support.md#dragonsdogma2) | 40 个 | 菜单与提示部分收录 | 待验证 |
-| [鬼泣 5](docs/mod-support.md#devilmaycry5) | 14 个 | 菜单与提示部分收录 | 待验证 |
-| [生化危机 2 重制版](docs/mod-support.md#residentevil22019) | 15 个 | 菜单与提示部分收录 | 待验证 |
-| [生化危机 3 重制版](docs/mod-support.md#residentevil32020) | 9 个 | 菜单与提示部分收录 | 待验证 |
-| [生化危机 8：村庄](docs/mod-support.md#residentevilvillage) | 9 个 | 菜单与提示部分收录 | 待验证 |
-| [生化危机 7](docs/mod-support.md#residentevil7) | 18 个 | 菜单与提示部分收录 | 待验证 |
-| [怪物猎人物语 3](docs/mod-support.md#monsterhunterstories3twistedreflection) | 33 个 | 菜单与提示部分收录 | 待验证 |
-| [鬼武者：剑之道](docs/mod-support.md#onimushawayofthesword) | 42 个 | 菜单与提示部分收录 | 待验证 |
-| [丧尸围城 豪华复刻版](docs/mod-support.md#deadrisingdeluxeremaster) | 12 个 | 菜单与提示部分收录 | 待验证 |
-| [识质存在](docs/mod-support.md#pragmata) | 5 个 | 菜单与提示部分收录 | 待验证 |
+| [怪物猎人：荒野](docs/mod-support.md#monsterhunterwilds) | 70 个 | 菜单与提示部分收录 | 待验证 |
+| [街头霸王 6](docs/mod-support.md#streetfighter6) | 12 个 | 菜单与提示部分收录 | 待验证 |
+| [生化危机 4 重制版](docs/mod-support.md#residentevil42023) | 32 个 | 菜单与提示部分收录 | 待验证 |
+| [生化危机：安魂曲](docs/mod-support.md#residentevilrequiem) | 24 个 | 菜单与提示部分收录 | 待验证 |
+| [怪物猎人：崛起](docs/mod-support.md#monsterhunterrise) | 65 个 | 菜单与提示部分收录 | 待验证 |
+| [龙之信条 2](docs/mod-support.md#dragonsdogma2) | 43 个 | 菜单与提示部分收录 | 待验证 |
+| [鬼泣 5](docs/mod-support.md#devilmaycry5) | 15 个 | 菜单与提示部分收录 | 待验证 |
+| [生化危机 2 重制版](docs/mod-support.md#residentevil22019) | 18 个 | 菜单与提示部分收录 | 待验证 |
+| [生化危机 3 重制版](docs/mod-support.md#residentevil32020) | 11 个 | 菜单与提示部分收录 | 待验证 |
+| [生化危机 8：村庄](docs/mod-support.md#residentevilvillage) | 11 个 | 菜单与提示部分收录 | 待验证 |
+| [生化危机 7](docs/mod-support.md#residentevil7) | 21 个 | 菜单与提示部分收录 | 待验证 |
+| [怪物猎人物语 3](docs/mod-support.md#monsterhunterstories3twistedreflection) | 35 个 | 菜单与提示部分收录 | 待验证 |
+| [鬼武者：剑之道](docs/mod-support.md#onimushawayofthesword) | 44 个 | 菜单与提示部分收录 | 待验证 |
+| [丧尸围城 豪华复刻版](docs/mod-support.md#deadrisingdeluxeremaster) | 13 个 | 菜单与提示部分收录 | 待验证 |
+| [识质存在](docs/mod-support.md#pragmata) | 7 个 | 菜单与提示部分收录 | 待验证 |
 | [逆转裁判 456 王泥喜精选集](docs/mod-support.md#apollojusticeaceattorneytrilogy) | 2 个 | 菜单与提示部分收录 | 待验证 |
 | [祇：女神之路](docs/mod-support.md#kunitsugamipathofthegoddess) | 0 个 | 待补充 | — |
 | [鬼武者 2](docs/mod-support.md#onimusha2samuraisdestiny) | 1 个 | 菜单与提示部分收录 | 待验证 |
