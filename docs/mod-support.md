@@ -2,7 +2,7 @@
 
 此清单只记录依赖 REFramework 运行、且界面英文经过本前置翻译入口的 Mod。工作内容是补充本项目的源码词库；原作者 Mod 只用于核对英文与调用路径，不修改原 Mod。**已收录不等于整套 Mod 已完整汉化，也不等于已经打包或游戏内实测。**
 
-核对日期：2026-12-17。按游戏参考 N 网累计下载量，兼顾历史热门模组和近期新作。仅收录依赖 REFramework、且已核实有英文界面经过本前置翻译入口的模组。共用组件仅记录已核对的界面控件。清单顺序不代表全站排名，纯外观、纯数据、独立程序和无法核对翻译路径的项目不计入。
+核对日期：2026-12-17。按游戏核对 Nexus Mods 与作者 GitHub 独立发布的作品，仅收录依赖 REFramework 且有实际界面文字经过本前置翻译入口的 MOD。来源固定到附件校验值或源码提交。纯外观、纯数据、独立程序及无法核实翻译路径的作品不计入。
 
 附件版本、脚本自身版本、页面显示版本与关联 GitHub 源码提交分别标记；关联源码不冒充 Nexus 原包。原包校验值、词库引用和来源提交见[结构化记录](../mod-support.json)。
 
@@ -12,7 +12,7 @@
 
 ## 怪物猎人：荒野
 
-当前收录 **70 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **83 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -46,8 +46,8 @@
 | [#16 Health Bars](https://www.nexusmods.com/monsterhunterwilds/mods/16) | 附件 0.1.1 | 生命条显示设置，含版本号的菜单入口 | 部分词条已收录；游戏内待验证 |
 | [#1317 Auto Itembuff](https://www.nexusmods.com/monsterhunterwilds/mods/1317) | 附件 1.3 | 自动使用道具增益与启用设置 | 部分词条已收录；游戏内待验证 |
 | [#573 Auto-Skip Repetitive Cutscenes](https://www.nexusmods.com/monsterhunterwilds/mods/573) | 附件 0.3.1 | 跳过重复过场的设置 | 部分词条已收录；游戏内待验证 |
-| [#1096 Permanent Event Quests and Custom Quest Loader](https://www.nexusmods.com/monsterhunterwilds/mods/1096) | 附件 1.12.0 | 常驻活动任务和重新加载按钮，按作者说明补充菜单名，新版原包待核对 | 部分词条已收录；游戏内待验证 |
-| [#3 Hide Sheathed Weapons](https://www.nexusmods.com/monsterhunterwilds/mods/3) | 附件 1.5 | 收刀后的武器显隐、战斗与营地限制 | 部分词条已收录；游戏内待验证 |
+| [#1096 Permanent Event Quests and Custom Quest Loader](https://www.nexusmods.com/monsterhunterwilds/mods/1096) | 附件 v1.13.0 | 活动任务加载器菜单和重载按钮；按 1.13.0 原包核对 | 部分词条已收录；游戏内待验证 |
+| [#3 Hide Sheathed Weapons](https://www.nexusmods.com/monsterhunterwilds/mods/3) | 附件 1.6 | 隐藏收起的武器、战斗中显隐、仅据点隐藏和备用武器显隐；按 1.6 原包核对 | 部分词条已收录；游戏内待验证 |
 | [#899 Quest Stealer](https://www.nexusmods.com/monsterhunterwilds/mods/899) | 附件 1.21 | 任务提取、原野调查历史与操作确认 | 部分词条已收录；游戏内待验证 |
 | [#64 Auto Meal](https://www.nexusmods.com/monsterhunterwilds/mods/64) | 附件 1.4 | 自动用餐、物品消耗与武器配置 | 部分词条已收录；游戏内待验证 |
 | [#520 Faster Popup Messages](https://www.nexusmods.com/monsterhunterwilds/mods/520) | 附件 1.0 | 弹出消息显示时间，菜单标题 | 部分词条已收录；游戏内待验证 |
@@ -86,16 +86,27 @@
 | [#1053 Hunt Solo - Control Behavior for Handler Palico Seikret and Support Hunters](https://www.nexusmods.com/monsterhunterwilds/mods/1053) | 关联源码 `977337c7`（不等同于附件版本） | 默认英文界面中的编纂者、支援猎人、随从猫跟随选项、鹭鹰龙显示和开发者设置 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
 | [#1139 Layered Armor and Weapon Unlocker](https://www.nexusmods.com/monsterhunterwilds/mods/1139) | 附件 1.5 | 猎人与随从猫的外观防具和武器菜单、全部解锁、仅解锁清单内装备、重新锁定、按名称选择及 14 种武器类别 | 部分词条已收录；游戏内待验证 |
 | [#4091 BetterSoS](https://www.nexusmods.com/monsterhunterwilds/mods/4091) | 关联源码 `a6a0870a`（不等同于附件版本） | 救援任务搜索和自动接取、任务与怪物筛选、武器及愿望单条件、按键绑定和帮助提示 | 部分词条已收录；游戏内待验证 |
+| [#67 Highlight Enmey Wounds and Weak Points](https://www.nexusmods.com/monsterhunterwilds/mods/67) | 附件 1.0 | 伤口与弱点高亮的前置菜单入口、启用和调试开关 | 部分词条已收录；游戏内待验证 |
+| [#446 Auto Close The Recommendation Dialog](https://www.nexusmods.com/monsterhunterwilds/mods/446) | 附件 1.3.4 | 自动关闭推荐提示的菜单标题、重复提醒、自定义对话框及日志设置 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
+| [#78 Auto Hide Mantles](https://www.nexusmods.com/monsterhunterwilds/mods/78) | 附件 1.1 | 自动隐藏衣装的前置菜单入口、启用和调试开关 | 部分词条已收录；游戏内待验证 |
+| [#4275 AutoDodge and AutoGuard (WIP for all weapons)](https://www.nexusmods.com/monsterhunterwilds/mods/4275) | 关联源码 `44615d4d`（不等同于附件版本） | 自动闪避与精准防御窗口、各武器冷却、相杀和拔刀触发设置 | 部分词条已收录；游戏内待验证 |
+| [#4455 Best Clear Time Mark](https://www.nexusmods.com/monsterhunterwilds/mods/4455) | 关联源码 `b6aea071`（不等同于附件版本） | 任务最佳完成时间标记的启用、单人及当前双武器筛选 | 部分词条已收录；游戏内待验证 |
+| [#1604 Bowling Cheater](https://www.nexusmods.com/monsterhunterwilds/mods/1604) | 关联源码 `f19e104c`（不等同于附件版本） | 保龄球得分调整的菜单入口与启用开关 | 部分词条已收录；游戏内待验证 |
+| [#1081 HitboxViewer](https://www.nexusmods.com/monsterhunterwilds/mods/1081) | 关联源码 `5d427ce0`（不等同于附件版本） | 攻击、受击、碰撞与挤压判定框的设置菜单、配色、日志、时间控制及按键绑定 | 部分词条已收录；游戏内待验证 |
+| [#4796 LobbyQuestNotifier](https://www.nexusmods.com/monsterhunterwilds/mods/4796) | 关联源码 `ce0a3b64`（不等同于附件版本） | 大厅任务通知的前置设置菜单、搜索、声音、通知卡片和参加条件筛选 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
+| [#3951 Keep Wishlist Page](https://www.nexusmods.com/monsterhunterwilds/mods/3951) | 关联源码 `a7d31e11`（不等同于附件版本） | 加工店愿望单页码记忆的菜单入口与启用开关 | 部分词条已收录；游戏内待验证 |
+| [#3246 Sound Debugger - game sound event logging](https://www.nexusmods.com/monsterhunterwilds/mods/3246) | 关联源码 `4bb4db53`（不等同于附件版本） | 声音调试器的日志、重播、筛选、配置和未知事件记录设置（随机播放短词存在全局歧义，未覆盖） | 部分词条已收录；游戏内待验证 |
+| [#2042 Customize FPS](https://www.nexusmods.com/monsterhunterwilds/mods/2042) | 关联源码 `260143e1`（不等同于附件版本） | 按游戏状态设置帧率上限和帧生成 | 部分词条已收录；游戏内待验证 |
+| [#4252 Keybind Deblocker](https://www.nexusmods.com/monsterhunterwilds/mods/4252) | 关联源码 `2a54a676`（不等同于附件版本） | 解除按键绑定限制的启用、配置备份、重命名、恢复和删除确认 | 部分词条已收录；游戏内待验证 |
+| [#5346 No Focus Mode](https://www.nexusmods.com/monsterhunterwilds/mods/5346) | 关联源码 `93f2fc59`（不等同于附件版本） | 集中模式的瞄准、伤口显示、集中弱点攻击按键与龙击炮瞄准方式 | 部分词条已收录；游戏内待验证 |
 
 <details>
-<summary>已核对但未纳入词库（22 个，不计入收录数）</summary>
+<summary>已核对但未纳入词库（19 个，不计入收录数）</summary>
 
 | 模组（点击前往 N 网） | 未收录原因 |
 | --- | --- |
 | [Min-Max Legal Random Monster Sizes - Gold - Silver Crowns](https://www.nexusmods.com/monsterhunterwilds/mods/28) | 已核原包实现清单，未发现可进入宿主ImGui翻译入口的设置源码；不以数据/资源包计收录。 |
-| [Highlight Enmey Wounds and Weak Points](https://www.nexusmods.com/monsterhunterwilds/mods/67) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
 | [Skip Intro Logos](https://www.nexusmods.com/monsterhunterwilds/mods/72) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
-| [Auto Hide Mantles](https://www.nexusmods.com/monsterhunterwilds/mods/78) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
 | [_ScriptCore](https://www.nexusmods.com/monsterhunterwilds/mods/87) | 已核_SharedCore/Imgui.lua与Functions.lua仅导出共用函数，没有自注册绘制回调；作为依赖库保留，不将开发辅助控件定义计成自身实际界面。 |
 | [Unlimited Character and Palico Edits](https://www.nexusmods.com/monsterhunterwilds/mods/133) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
 | [Item Buff Duration](https://www.nexusmods.com/monsterhunterwilds/mods/147) | 已核原包实现清单，未发现可进入宿主ImGui翻译入口的设置源码；不以数据/资源包计收录。 |
@@ -106,7 +117,6 @@
 | [Dual Blades and Bow auto dodge attacks](https://www.nexusmods.com/monsterhunterwilds/mods/290) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
 | [Infinite Cooking Ingredients](https://www.nexusmods.com/monsterhunterwilds/mods/347) | 已核原包实现清单，未发现可进入宿主ImGui翻译入口的设置源码；不以数据/资源包计收录。 |
 | [Free Rest](https://www.nexusmods.com/monsterhunterwilds/mods/435) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
-| [Auto Close The Recommendation Dialog](https://www.nexusmods.com/monsterhunterwilds/mods/446) | 界面存在，但未确认有需新增的完整固定英文叶子；内置中文、纯ID、技术缩写不凑词库收录数。 |
 | [CustomFreeQuest](https://www.nexusmods.com/monsterhunterwilds/mods/464) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
 | [No Color Filters](https://www.nexusmods.com/monsterhunterwilds/mods/516) | 已核原包实现清单，未发现可进入宿主ImGui翻译入口的设置源码；不以数据/资源包计收录。 |
 | [Legal Max Roll Investigations](https://www.nexusmods.com/monsterhunterwilds/mods/661) | 已核原包实现清单，未发现可进入宿主ImGui翻译入口的设置源码；不以数据/资源包计收录。 |
@@ -121,7 +131,7 @@
 
 ## 街头霸王 6
 
-当前收录 **12 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **22 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -129,14 +139,24 @@
 | [#944 MMDK - Moveset Mod Manager](https://www.nexusmods.com/streetfighter6/mods/944) | 页面标记 1.0.7；附件版本未核实 | 招式管理器本体的管理、研究及固定编辑控件 | 部分词条已收录；游戏内待验证 |
 | [#2569 ReplayLabs](https://www.nexusmods.com/streetfighter6/mods/2569) | 页面标记 1.1；附件版本未核实 | 录像训练的控制面板、播放与循环设置 | 部分词条已收录；游戏内待验证 |
 | [#2971 Hitbox and Info viewer](https://www.nexusmods.com/streetfighter6/mods/2971) | 页面标记 0.0.5；附件版本未核实 | 对战信息与碰撞框显示设置 | 部分词条已收录；游戏内待验证 |
-| [#3167 Training Mode Plus](https://www.nexusmods.com/streetfighter6/mods/3167) | 页面标记 1.1；附件版本未核实 | 训练模式双方的生命、斗气、SA及相关设置 | 部分词条已收录；游戏内待验证 |
+| [#3167 Training Mode Plus](https://www.nexusmods.com/streetfighter6/mods/3167) | 附件 2.0 | 2.0 保留的判定框查看器设置菜单：显示对象、预设、同步、撞墙标记、判定框类型、填充、轮廓及各玩家不透明度；原生训练菜单不在本前置范围 | 部分词条已收录；游戏内待验证 |
 | [#3173 SF6 Wael Training Tools](https://www.nexusmods.com/streetfighter6/mods/3173) | 关联源码 `c7c72b6e`（不等同于附件版本） | 连段试炼、训练脚本与录制槽管理界面，连段数据导入和挑战结果 | 部分词条已收录；游戏内待验证 |
 | [#3966 Training Mode Drill Share](https://www.nexusmods.com/streetfighter6/mods/3966) | 附件 v0.6 | 训练分享主窗口、我的训练、录制槽命名、筛选、导入分享、剪贴板操作、叠加层与检查工具 | 部分词条已收录；游戏内待验证 |
 | [#4340 NASK Fighter ( Photo Mode )](https://www.nexusmods.com/streetfighter6/mods/4340) | 关联源码 `ab166a06`（不等同于附件版本） | 英文模式下的拍照界面设置、灯光、骨骼姿势、镜头控制、图库及快捷键 | 部分词条已收录；游戏内待验证 |
 | [#1485 SF6 Balance Tweaks](https://www.nexusmods.com/streetfighter6/mods/1485) | 附件 1.02 | 平衡性调整菜单中的预设、斗气格挡、冲锋、迸放、反攻、OD 必杀技消耗、伤害与对战速度 | 部分词条已收录；游戏内待验证 |
-| [#3178 Better Hitbox Display](https://www.nexusmods.com/streetfighter6/mods/3178) | 关联源码 `f8855b46`（不等同于附件版本） | 判定框查看器、各类判定框与轮廓开关、预设管理、双方设置复制和重置 | 部分词条已收录；游戏内待验证 |
+| [#3178 Better Hitbox Display](https://www.nexusmods.com/streetfighter6/mods/3178) | 关联源码 `f8855b46`（不等同于附件版本） | 按作者未发布开发提交补充判定框菜单、显示时长、属性标记、预设备份重置、通知、模式与快捷键 | 部分词条已收录；游戏内待验证 |
 | [#3160 _ScriptCore](https://www.nexusmods.com/streetfighter6/mods/3160) | 关联源码 `36420d37`（不等同于附件版本） | 使用该库的脚本在热键绑定按钮和右键菜单中显示的清除、恢复默认与修饰键选项 | 部分词条已收录；游戏内待验证 |
-| [#3637 Attack Info](https://www.nexusmods.com/streetfighter6/mods/3637) | 关联源码 `c26ef8bf`（不等同于附件版本） | 攻击信息菜单中的简洁视图、受击和防御时的更新及清除条件、透明度、位置、模式与调试日志选项 | 部分词条已收录；游戏内待验证 |
+| [#3637 Attack Info](https://www.nexusmods.com/streetfighter6/mods/3637) | 关联源码 `c26ef8bf`（不等同于附件版本） | 按作者未发布开发提交补充单位、更新条件、模式提示、恢复结束条件与日志选项 | 部分词条已收录；游戏内待验证 |
+| [#3410 PC P2P](https://www.nexusmods.com/streetfighter6/mods/3410) | 附件 0.3 | 键盘操作后显示的三种 P2P 固定状态提示，依赖中文前置宿主 draw.text 翻译入口 | 部分词条已收录；游戏内待验证 |
+| [#4448 Hit Sweat Splash Effect customizer](https://www.nexusmods.com/streetfighter6/mods/4448) | 附件 1.01 | 命中特效、汗液与湿润的预设管理、持续时间、颜色、骨骼与导入设置 | 部分词条已收录；游戏内待验证 |
+| [#3634 BetterTrain SF6](https://www.nexusmods.com/streetfighter6/mods/3634) | 关联源码 `9217f0a7`（不等同于附件版本） | 训练录制库存、原生录制槽、八槽组合的保存载入和面板开关，限英语模式的前置菜单 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
+| [#3416 Nappu Sakku](https://www.nexusmods.com/streetfighter6/mods/3416) | 关联源码 `0c186ba8`（不等同于附件版本） | 前置设置树、顶部按钮栏与叠加界面显示开关、实时识别标题；不含独立 Direct2D 画面 | 部分词条已收录；游戏内待验证 |
+| [#3312 Show FPS](https://www.nexusmods.com/streetfighter6/mods/3312) | 附件 1 | 帧率面板设置、四角定位、边距和重置位置按钮 | 部分词条已收录；游戏内待验证 |
+| [#3858 SF6 Mini Window](https://www.nexusmods.com/streetfighter6/mods/3858) | 附件 1.4 | 小窗口尺寸、边距、置顶、热键与位置设置（核对作者 1.4 可选源码包） | 部分词条已收录；游戏内待验证 |
+| [#4070 Offline Replay Vault](https://www.nexusmods.com/streetfighter6/mods/4070) | 附件 v0.4.1 | 离线录像备份库的窗口、自动备份、逐帧采集、通知与诊断选项 | 部分词条已收录；游戏内待验证 |
+| [#4088 Avatar Arcade Spar - AI Level 1-8](https://www.nexusmods.com/streetfighter6/mods/4088) | 附件 1 | 虚拟形象街机切磋模式的 AI 等级与覆盖开关 | 部分词条已收录；游戏内待验证 |
+| [#4502 Dynamic Victory Quotes (DVQ)](https://www.nexusmods.com/streetfighter6/mods/4502) | 附件 1.00 | 动态胜利对白的英语设置菜单、宿敌选项、记录窗口与备份按钮，限静态前置控件，不含对白正文 | 部分词条已收录；游戏内待验证 |
+| [#4495 Salt to Sweat](https://www.nexusmods.com/streetfighter6/mods/4495) | 附件 1 | 败局健身提醒的条件、待办、训练规则、历史与配置菜单，限英语模式 | 部分词条已收录；游戏内待验证 |
 
 <details>
 <summary>已核对但未纳入词库（3 个，不计入收录数）</summary>
@@ -153,7 +173,7 @@
 
 ## 生化危机 4 重制版
 
-当前收录 **32 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **42 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -189,6 +209,16 @@
 | [#407 Kick Open Doors - Melee Anytime](https://www.nexusmods.com/residentevil42023/mods/407) | 附件 1.9.2 | 踢门与随时近战菜单、按键绑定、踢击动作和镜头设置、角色加速选项及自定义伤害面板 | 部分词条已收录；游戏内待验证 |
 | [#992 Auto save on pro](https://www.nexusmods.com/residentevil42023/mods/992) | 附件 1.1.0 | 专业难度自动保存菜单、自动保存开关、读档时恢复计时的选项和说明 | 部分词条已收录；游戏内待验证 |
 | [#5841 RE4R Graphics Enhancement](https://www.nexusmods.com/residentevil42023/mods/5841) | 附件 2.0.1 | 画质增强菜单、阴影、角色细节、屏幕空间反射与环境光遮蔽、体积雾、光追、配置管理、4 个预设及悬停说明 | 部分词条已收录；游戏内待验证 |
+| [#83 REFramework Direct2D](https://www.nexusmods.com/residentevil42023/mods/83) | 关联源码 `0310cdd3`（不等同于附件版本） | REFramework D2D 设置面板标题、最大更新频率滑块和脚本错误提示标题 | 部分词条已收录；游戏内待验证 |
+| [#5951 Parry Grabs](https://www.nexusmods.com/residentevil42023/mods/5951) | 附件 0.6 | 抵挡抓取的设置入口与自动弹反测试开关 | 部分词条已收录；游戏内待验证 |
+| [#2140 Easy Parry](https://www.nexusmods.com/residentevil42023/mods/2140) | 附件 1.0.0 | 弹反预设菜单及四档难度预设 | 部分词条已收录；游戏内待验证 |
+| [#6084 All in one Ultimate trainer](https://www.nexusmods.com/residentevil42023/mods/6084) | 附件 1 | 修改器总开关、生命、弹药、手雷、小刀耐久、一击必杀和弹反选项 | 部分词条已收录；游戏内待验证 |
+| [#5860 Money (Pesetas) Multiplier](https://www.nexusmods.com/residentevil42023/mods/5860) | 附件 1 | 金钱倍率开关、快速滑块与精确数值输入 | 部分词条已收录；游戏内待验证 |
+| [#3166 Holster On Command](https://www.nexusmods.com/residentevil42023/mods/3166) | 附件 v1.0.4 | 收枪设置面板、小刀自动收起、控制方式与键鼠手柄设置 | 部分词条已收录；游戏内待验证 |
+| [#4970 Infinite Ammo and Durability](https://www.nexusmods.com/residentevil42023/mods/4970) | 附件 1.5.0.0 | 无限弹药、小刀耐久与耐久模块的启用选项 | 部分词条已收录；游戏内待验证 |
+| [#2098 Universal Lasers](https://www.nexusmods.com/residentevil42023/mods/2098) | 附件 1.0.3 | 通用激光菜单和激光颜色选择 | 部分词条已收录；游戏内待验证 |
+| [#6531 Auto Pick Up Items](https://www.nexusmods.com/residentevil42023/mods/6531) | 附件 4 | 自动拾取的金钱、弹药、手雷、恢复品、资源、贵重品、小刀类别及距离、延迟设置 | 部分词条已收录；游戏内待验证 |
+| [#7517 Skip Puzzles](https://www.nexusmods.com/residentevil42023/mods/7517) | 附件 1.2 | 跳过谜题菜单、快捷键改绑提示与手柄组合键开关 | 部分词条已收录；游戏内待验证 |
 
 <details>
 <summary>已核对但未纳入词库（8 个，不计入收录数）</summary>
@@ -210,7 +240,7 @@
 
 ## 生化危机：安魂曲
 
-当前收录 **24 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **35 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -223,7 +253,7 @@
 | [#401 Basic Mod Menu](https://www.nexusmods.com/residentevilrequiem/mods/401) | 页面标记 1.3.0；附件版本未核实 | 角色、武器、移动与作弊功能开关，生命值分类 | 部分词条已收录；游戏内待验证 |
 | [#2109 LMDF Gameplay Customizer](https://www.nexusmods.com/residentevilrequiem/mods/2109) | 页面标记 2.3；附件版本未核实 | 角色、伤害、物品出现权重和战斗自定义设置 | 部分词条已收录；游戏内待验证 |
 | [#3353 AI Partner - Grace and Leon (Campaign and Leon Must Die)](https://www.nexusmods.com/residentevilrequiem/mods/3353) | 关联源码 `badc6078`（不等同于附件版本） | AI 搭档安装检查、角色与指令、战斗、救援、服装和跟随设置 | 部分词条已收录；游戏内待验证 |
-| [#3351 RE9 Co-op (Online)](https://www.nexusmods.com/residentevilrequiem/mods/3351) | 关联源码 `de20d2bf`（不等同于附件版本） | 合作大厅、加入与存档警告、角色视角、进度同步和搭档界面，直连方式说明 | 部分词条已收录；游戏内待验证 |
+| [#3351 RE9 Co-op (Online)](https://www.nexusmods.com/residentevilrequiem/mods/3351) | 关联源码 `de20d2bf`（不等同于附件版本） | 合作大厅、加入与存档警告、角色视角、进度同步和搭档界面、直连方式说明，含 0.17.2 版本标题 | 部分词条已收录；游戏内待验证 |
 | [#22 FOV Controls (Includes ADS and Hotkey Toggle)](https://www.nexusmods.com/residentevilrequiem/mods/22) | 关联源码 `b0b08014`（不等同于附件版本） | 视野角度、瞄准视野、切换视角快捷键与预览状态 | 部分词条已收录；游戏内待验证 |
 | [#255 Noclip](https://www.nexusmods.com/residentevilrequiem/mods/255) | 关联源码 `160eb2ad`（不等同于附件版本） | 穿墙模式、手柄和键盘操作、速度、角色位置与保护状态 | 部分词条已收录；游戏内待验证 |
 | [#588 Scope Resolution Fix](https://www.nexusmods.com/residentevilrequiem/mods/588) | 关联源码 `97a1e775`（不等同于附件版本） | 瞄准镜显示和基础缩放倍率 | 部分词条已收录；游戏内待验证 |
@@ -231,13 +261,24 @@
 | [#1015 Sensitivity Scaling Fix (Scope Sensitivity Fix)](https://www.nexusmods.com/residentevilrequiem/mods/1015) | 关联源码 `8b241d23`（不等同于附件版本） | 视距系数、自定义灵敏度与瞄准镜倍率 | 部分词条已收录；游戏内待验证 |
 | [#1152 Custom Sensitivity](https://www.nexusmods.com/residentevilrequiem/mods/1152) | 关联源码 `a632478e`（不等同于附件版本） | 格蕾丝与里昂在不同视角下的水平、垂直和瞄准灵敏度 | 部分词条已收录；游戏内待验证 |
 | [#82 Better Movement Speed](https://www.nexusmods.com/residentevilrequiem/mods/82) | 关联源码 `91f534b2`（不等同于附件版本） | 移动速度菜单、角色与敌人分组、行走和奔跑速度及默认预设 | 部分词条已收录；游戏内待验证 |
-| [#425 Realistic Rate of Fire and Select-Fire](https://www.nexusmods.com/residentevilrequiem/mods/425) | 关联源码 `63cdd69c`（不等同于附件版本） | 拟真射速菜单、配置管理、镜头和动画选项、提示样式与快捷键 | 部分词条已收录；游戏内待验证 |
+| [#425 Realistic Rate of Fire and Select-Fire](https://www.nexusmods.com/residentevilrequiem/mods/425) | 附件 1.4.4 | 拟真射速、配置文件、武器射击模式、镜头与动画后坐力、晃动范围、模式提示样式及快捷键的菜单与参数说明（按 N 网 1.4.4 原包） | 部分词条已收录；游戏内待验证 |
 | [#424 Iron Sights and Steady Aim](https://www.nexusmods.com/residentevilrequiem/mods/424) | 关联源码 `fd3bfaeb`（不等同于附件版本） | 第一人称视角、镜头过渡、准星显示、位置偏移、手臂关节与快捷键菜单 | 部分词条已收录；游戏内待验证 |
 | [#64 Proper 3rd Person Camera Mod for RE9](https://www.nexusmods.com/residentevilrequiem/mods/64) | 关联源码 `9aaca7fb`（不等同于附件版本） | 第三人称镜头菜单、距离倍率、等待状态和设置生效提示 | 部分词条已收录；游戏内待验证 |
 | [#611 Aiming Left Hand Offset Fix](https://www.nexusmods.com/residentevilrequiem/mods/611) | 关联源码 `e9b1e316`（不等同于附件版本） | 左手位置修正、角色开关、距离阈值和配置按钮 | 部分词条已收录；游戏内待验证 |
 | [#44 _ScriptCore](https://www.nexusmods.com/residentevilrequiem/mods/44) | 附件 1.2.06 | 由其他脚本调用的快捷键控件，包括按键绑定状态、悬停提示、清空与恢复默认值、组合键开关 | 部分词条已收录；游戏内待验证 |
 | [#128 Infinite Items](https://www.nexusmods.com/residentevilrequiem/mods/128) | 附件 1.2.0 | 无限道具菜单、道具名称语言开关及恢复生命、格蕾丝和里昂的道具分类。单个道具名称沿用原模组的语言设置 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
 | [#1866 Requiem Better Flashlight](https://www.nexusmods.com/residentevilrequiem/mods/1866) | 附件 1.2 | 手电筒增强开关、亮度、照射距离、体积散射和打火机亮度调节，保存设置、恢复默认值及状态提示 | 部分词条已收录；游戏内待验证 |
+| [#25 CHEAT - inf ammo and HP](https://www.nexusmods.com/residentevilrequiem/mods/25) | 附件 1.3 | 原包三个前置面板中的无限生命和弹药、手枪连射、自动弹反与辅助瞄准固定选项。 | 部分词条已收录；游戏内待验证 |
+| [#416 RE Requiem Trainer by thaaaef](https://www.nexusmods.com/residentevilrequiem/mods/416) | 附件 1.1.5 | 修改器的章节、角色、战斗、敌人、移动、时间和存读档面板，以及固定物品菜单；不包含自绘HUD和动态状态。 | 部分词条已收录；游戏内待验证 |
+| [#278 Discord Rich Presence RE9](https://www.nexusmods.com/residentevilrequiem/mods/278) | 关联源码 `8574cc0d`（不等同于附件版本） | Discord状态面板的标题、区域、章节、难度、角色、生命值、护甲和心率固定标签；Discord外部状态和拼接数据不在词库覆盖范围 | 部分词条已收录；游戏内待验证 |
+| [#1081 RE9VR Immersion Enhancer (Bhaptics Truegear support)](https://www.nexusmods.com/residentevilrequiem/mods/1081) | 附件 3.2.4 | 仅原包中直接注册宿主回调的手电筒枪口绑定设置和诊断面板固定按钮。VR动作、外部触觉与游戏消息不宣称全部翻译。 | 部分词条已收录；游戏内待验证 |
+| [#2119 (REFramework Plugin) RE9 Forced](https://www.nexusmods.com/residentevilrequiem/mods/2119) | 关联源码 `7dcf9214`（不等同于附件版本） | 强制操作插件的主窗口、存档按钮及物品栏、场景拾取、目录和流程页签固定入口；动态对象列表和开发调试不在范围。 | 部分词条已收录；游戏内待验证 |
+| [#1900 (REFramework Plugin) Basic Trainer and Additional Save Slots](https://www.nexusmods.com/residentevilrequiem/mods/1900) | 关联源码 `7dcf9214`（不等同于附件版本） | 基础插件的无敌、弹药、手斧耐久、通关点数与信用点界面；额外存档槽模块无可见菜单，不额外算MOD。 | 部分词条已收录；游戏内待验证 |
+| [#3189 RE9 Trainer (REFramework Lua Mod)](https://www.nexusmods.com/residentevilrequiem/mods/3189) | 关联源码 `54f144a5`（不等同于附件版本） | 英文模式下的战斗、武器、经济和CP应用菜单；原作者内置简中保留 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
+| [#1849 RE9-Save-Tools](https://www.nexusmods.com/residentevilrequiem/mods/1849) | 附件 0.2.1 | 存档工具的菜单标题、更改和取消快捷键按钮及按键提示；原生存读档界面不计入。 | 部分词条已收录；游戏内待验证 |
+| [#276 VaultSave - RE9 Phantom Portal](https://www.nexusmods.com/residentevilrequiem/mods/276) | 关联源码 `2441a76e`（不等同于附件版本） | 幻影传送门的设置、按键绑定、1至10号位置槽选择、保存和传送按钮及固定反馈提示，限英文模式 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
+| [#3281 Insanity Autosave](https://www.nexusmods.com/residentevilrequiem/mods/3281) | 关联源码 `af45a108`（不等同于附件版本） | 疯狂难度自动存档菜单、启用开关和难度限定说明 | 部分词条已收录；游戏内待验证 |
+| [#2891 XeUnlock](https://www.nexusmods.com/residentevilrequiem/mods/2891) | 关联源码 `1494c4b9`（不等同于附件版本） | 超分辨率技术选择、画质查询与帧生成的设置和固定状态，不包含动态日志 | 部分词条已收录；游戏内待验证 |
 
 <details>
 <summary>已核对但未纳入词库（3 个，不计入收录数）</summary>
@@ -254,7 +295,7 @@
 
 ## 怪物猎人：崛起
 
-当前收录 **65 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **75 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -323,9 +364,19 @@
 | [#378 Skip Dango Song (and Motley Mix)](https://www.nexusmods.com/monsterhunterrise/mods/378) | 附件 1.5.0 | 跳过兔团子歌曲、用餐及万能料理动画的开关、通知语言选项和配置保存警告。游戏通知已自带中文。 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
 | [#43 Monster Has HP Bar](https://www.nexusmods.com/monsterhunterrise/mods/43) | 关联源码 `21f995b4`（不等同于附件版本） | 怪物血条设置面板的字体、显示位置、保存按钮和状态提示，不含战斗中的独立血条绘制。 | 部分词条已收录；游戏内待验证 |
 | [#1264 Talisman Organizer](https://www.nexusmods.com/monsterhunterrise/mods/1264) | 关联源码 `8a07c946`（不等同于附件版本） | 护石整理器设置、整理按钮、技能等级保留规则、跳过已锁定护石、手柄与键盘快捷键和技能数据更新。 | 部分词条已收录；游戏内待验证 |
+| [#86 Dragonheart (Valstrax Set Skill) Adrenaline and Heroics Indicator](https://www.nexusmods.com/monsterhunterrise/mods/86) | 附件 5.0 | 脚本生成界面中的固定错误与未生效状态提示；仅有限状态，血量标记的独立绘制不计入 | 部分词条已收录；游戏内待验证 |
+| [#3993 Rise Rehydrated - Visual Overhaul](https://www.nexusmods.com/monsterhunterrise/mods/3993) | 关联源码 `d5b94ef1`（不等同于附件版本） | 宿主设置中的 LUT 管理、画面、泛光雾效、阴影、预设和环境配置；限核实的固定标签 | 部分词条已收录；游戏内待验证 |
+| [#2182 HitboxViewer](https://www.nexusmods.com/monsterhunterrise/mods/2182) | 关联源码 `ee7f0070`（不等同于附件版本） | 宿主菜单里的攻击、受击、挤压及碰撞判定框开关、绘制、轨迹、时间倍率和按键绑定；不含插件独立绘制 | 部分词条已收录；游戏内待验证 |
+| [#720 Number Fantasy(REFramework)](https://www.nexusmods.com/monsterhunterrise/mods/720) | 关联源码 `3d90f4d6`（不等同于附件版本） | 数字外观倍率与随机显示的宿主设置和说明；仅改变显示数字的设置菜单 | 部分词条已收录；游戏内待验证 |
+| [#3793 Switch Axe Wilds HUD](https://www.nexusmods.com/monsterhunterrise/mods/3793) | 关联源码 `a819f0a2`（不等同于附件版本） | 斩斧 HUD 的显示开关、缩放、屏幕尺寸与位置重置，限宿主设置菜单 | 部分词条已收录；游戏内待验证 |
+| [#4103 MHR Haptic Feedback and Adaptive Trigger](https://www.nexusmods.com/monsterhunterrise/mods/4103) | 关联源码 `87732d00`（不等同于附件版本） | 手柄触觉包宿主面板的振动与自适应扳机开关、测试、太刀事件和基础调节；动态诊断和底层参数不计入 | 部分词条已收录；游戏内待验证 |
+| [#3997 Monster Hunter Rise Gyro Aim](https://www.nexusmods.com/monsterhunterrise/mods/3997) | 关联源码 `ca946f94`（不等同于附件版本） | 陀螺仪模组的宿主诊断文字和打开原生设置按钮；独立原生 GyroLib 设置窗口不计入 | 部分词条已收录；游戏内待验证 |
+| [#4141 Quick Quest Restart](https://www.nexusmods.com/monsterhunterrise/mods/4141) | 关联源码 `c1473d91`（不等同于附件版本） | 快速重开任务的前置设置、按键录入、重开按钮和确认提示；游戏原生选项页不计入 | 部分词条已收录；游戏内待验证 |
+| [#4158 AutoLoadout](https://www.nexusmods.com/monsterhunterrise/mods/4158) | 关联源码 `6b8fe2c7`（不等同于附件版本） | 自动应用道具组合的宿主开关、组合选择、快捷键面板和固定提示；动态组合名不计入 | 部分词条已收录；游戏内待验证 |
+| [#4159 AutoJoin](https://www.nexusmods.com/monsterhunterrise/mods/4159) | 关联源码 `0a4710c5`（不等同于附件版本） | 自动加入大厅任务的宿主开关、手动加入和可枚举状态提示；不含动态房间信息 | 部分词条已收录；游戏内待验证 |
 
 <details>
-<summary>已核对但未纳入词库（17 个，不计入收录数）</summary>
+<summary>已核对但未纳入词库（16 个，不计入收录数）</summary>
 
 | 模组（点击前往 N 网） | 未收录原因 |
 | --- | --- |
@@ -334,7 +385,6 @@
 | [Disable Other Players Pets](https://www.nexusmods.com/monsterhunterrise/mods/49) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
 | [display all the quest](https://www.nexusmods.com/monsterhunterrise/mods/53) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
 | [Bypass Illegal Charm check](https://www.nexusmods.com/monsterhunterrise/mods/66) | 已逐个核原包Lua及C/C++/C#实现清单，只有编译DLL/EXE而无可读显示实现，不能证明宿主翻译入口。 |
-| [Dragonheart (Valstrax Set Skill) Adrenaline and Heroics Indicator](https://www.nexusmods.com/monsterhunterrise/mods/86) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
 | [Proper Infinite Consumables - ammo Mod for MHR (Sunbreak)](https://www.nexusmods.com/monsterhunterrise/mods/136) | 已核原包实现清单，未发现可进入宿主ImGui翻译入口的设置源码；不以数据/资源包计收录。 |
 | [DeviceStutterFix](https://www.nexusmods.com/monsterhunterrise/mods/137) | 已逐个核原包Lua及C/C++/C#实现清单，只有编译DLL/EXE而无可读显示实现，不能证明宿主翻译入口。 |
 | [No Hit Stop](https://www.nexusmods.com/monsterhunterrise/mods/163) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
@@ -353,7 +403,7 @@
 
 ## 龙之信条 2
 
-当前收录 **43 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **54 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -369,7 +419,7 @@
 | [#261 Functional Pawns - Guild and Storage](https://www.nexusmods.com/dragonsdogma2/mods/261) | 页面标记 2.2；附件版本未核实 | 随从公会与仓库交互设置 | 部分词条已收录；游戏内待验证 |
 | [#301 Carry Me Senpai](https://www.nexusmods.com/dragonsdogma2/mods/301) | 页面标记 1.2.2；附件版本未核实 | 角色抱起与搬运相关的固定设置控件 | 部分词条已收录；游戏内待验证 |
 | [#340 Hide Helmet Ho(through LUA)](https://www.nexusmods.com/dragonsdogma2/mods/340) | 页面标记 1.2；附件版本未核实 | 主角与随从的头盔显示开关，菜单标题 | 部分词条已收录；游戏内待验证 |
-| [#349 Affinity Bar](https://www.nexusmods.com/dragonsdogma2/mods/349) | 页面标记 1.2.12；附件版本未核实 | 好感度列表、角色筛选、复活提示、衰减与增长规则、手柄击掌（按旧版脚本补译，1.2.22 原包待核对） | 部分词条已收录；游戏内待验证 |
+| [#349 Affinity Bar](https://www.nexusmods.com/dragonsdogma2/mods/349) | 附件 1.2.22 | 好感度条设置、角色列表与筛选、复活提示、好感度衰减和增长规则、击掌及亲密剧情、七步设置向导、预设和变化数值提示（按主包1.2.22静态核对；部分动态数值及原生剧情文字不在范围） | 部分词条已收录；游戏内待验证 |
 | [#365 Pawns Survive Brine](https://www.nexusmods.com/dragonsdogma2/mods/365) | 页面标记 2.0.0；附件版本未核实 | 随从落水存活的菜单标题与启用开关 | 部分词条已收录；游戏内待验证 |
 | [#420 Transmogify](https://www.nexusmods.com/dragonsdogma2/mods/420) | 页面标记 5.5.1；附件版本未核实 | 幻化、外观筛选与显示设置，含版本号的菜单入口 | 部分词条已收录；游戏内待验证 |
 | [#444 Teleportation](https://www.nexusmods.com/dragonsdogma2/mods/444) | 页面标记 v1.4.2；附件版本未核实 | 传送地点与角色传送的固定控件，位置与快捷键 | 部分词条已收录；游戏内待验证 |
@@ -379,9 +429,9 @@
 | [#730 Automatic lanterns](https://www.nexusmods.com/dragonsdogma2/mods/730) | 页面标记 1.1.0；附件版本未核实 | 玩家与随从提灯显示模式及夜间自动点亮 | 部分词条已收录；游戏内待验证 |
 | [#902 Extended Character Editor with a Jiggle Editor](https://www.nexusmods.com/dragonsdogma2/mods/902) | 页面标记 1.3.8；附件版本未核实 | 角色体型、头面部、物理效果与预设设置 | 部分词条已收录；游戏内待验证 |
 | [#1031 Content Editor](https://www.nexusmods.com/dragonsdogma2/mods/1031) | 关联源码 `12e6c0fc`（不等同于附件版本） | 内容编辑器搜索、数据编辑、任务测试、随行角色管理及缓存提示，作者说明、脚本与组件更新选项 | 部分词条已收录；游戏内待验证 |
-| [#1196 Bestiary - Aggressive Enemies and Variants](https://www.nexusmods.com/dragonsdogma2/mods/1196) | 页面标记 2.8.13；附件版本未核实 | 调试菜单、敌人动作分组与 538 个动作按钮（按 2.8.13 脚本，2.9 原包待核对） | 部分词条已收录；游戏内待验证 |
+| [#1196 Bestiary - Aggressive Enemies and Variants](https://www.nexusmods.com/dragonsdogma2/mods/1196) | 附件 2.9 | 调试菜单、敌人动作分组和动作按钮（按主包 2.9 静态核对，须开启 SHOW_MENU 且出现相应敌人；原有词条保留，新补分组 79 项及动作 433 项） | 部分词条已收录；游戏内待验证 |
 | [#2789 TrueLantern - Auto-Toggle and Oil Refill](https://www.nexusmods.com/dragonsdogma2/mods/2789) | 附件 2.0 | 灯笼自动补油、开关条件、世界配置和屏幕通知设置 | 部分词条已收录；游戏内待验证 |
-| [#2690 Direct Pawn Control - Play as Any Pawn. Includes Couch Co-op](https://www.nexusmods.com/dragonsdogma2/mods/2690) | 关联源码 `21025a75`（不等同于附件版本） | 追随者操控、双手柄合作、双人至四人分屏、镜头与音效、状态卡、快捷键和故障提示 | 部分词条已收录；游戏内待验证 |
+| [#2690 Direct Pawn Control - Play as Any Pawn. Includes Couch Co-op](https://www.nexusmods.com/dragonsdogma2/mods/2690) | 关联源码 `21025a75`（不等同于附件版本） | 双人至四人分屏、显存与帧耗时保护、镜头、体感瞄准、地图、光照、角色指令及开发测试设置；保留未运行于游戏的验证标记 | 部分词条已收录；游戏内待验证 |
 | [#338 Better Better Item Description](https://www.nexusmods.com/dragonsdogma2/mods/338) | 关联源码 `2df20abc`（不等同于附件版本） | 语言选择和装备状态加成（通过 _XYZApi 的前置设置菜单） | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
 | [#36 Higher Item Sell Price](https://www.nexusmods.com/dragonsdogma2/mods/36) | 关联源码 `2df20abc`（不等同于附件版本） | 售价倍率与价格基准（通过 _XYZApi 的前置设置菜单） | 部分词条已收录；游戏内待验证 |
 | [#176 Super Jump](https://www.nexusmods.com/dragonsdogma2/mods/176) | 关联源码 `2df20abc`（不等同于附件版本） | 跳跃高度、距离、滞空时间和生效提示（通过 _XYZApi 的前置设置菜单） | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
@@ -400,6 +450,17 @@
 | [#1144 Nick's Devtools](https://www.nexusmods.com/dragonsdogma2/mods/1144) | 附件 3.19.1 | Nick 开发工具主菜单、传送与飞行、时间与天气、战斗与龙附疫、敌人和机关生成、物品发放、动画与伤害追踪、关节、弹体、特效和声音面板的固定选项 | 部分词条已收录；游戏内待验证 |
 | [#601 REFramework Direct2D](https://www.nexusmods.com/dragonsdogma2/mods/601) | 关联源码 `0310cdd3`（不等同于附件版本） | REFramework D2D 设置面板标题、最大更新频率滑块和脚本错误提示标题 | 部分词条已收录；游戏内待验证 |
 | [#1427 Controller Diagonal Camera Fix](https://www.nexusmods.com/dragonsdogma2/mods/1427) | 关联源码 `ef9956a0`（不等同于附件版本） | 手柄斜向镜头修正面板、线性与幂函数响应模式、曲线指数、自动与手动死区、调试开关、重置失败次数及悬停提示 | 部分词条已收录；游戏内待验证 |
+| [#70 Enemy Drop Ferrystone (deprecated)](https://www.nexusmods.com/dragonsdogma2/mods/70) | 关联源码 `2df20abc`（不等同于附件版本） | 掉落设置菜单、采集点影响、任务与首领保护、五组掉落道具与概率（页面标注已弃用） | 部分词条已收录；游戏内待验证 |
+| [#282 (Deprecated) Better Chest](https://www.nexusmods.com/dragonsdogma2/mods/282) | 关联源码 `2df20abc`（不等同于附件版本） | 宝箱掉落菜单、双倍与额外掉落概率（页面标注已弃用，按作者现存脚本） | 部分词条已收录；游戏内待验证 |
+| [#1150 Dragon's Dogamma Modpack](https://www.nexusmods.com/dragonsdogma2/mods/1150) | 关联源码 `9fc41c94`（不等同于附件版本） | 仅整合包内 Lucky Scavenger 模块的职业掉落权重、宝箱与场景掉落及通知设置 | 部分词条已收录；游戏内待验证 |
+| [#380 (Deprecated) More Random Chest](https://www.nexusmods.com/dragonsdogma2/mods/380) | 关联源码 `2df20abc`（不等同于附件版本） | 随机宝箱设置菜单、替换概率和部分场景物件（页面标注已弃用） | 部分词条已收录；游戏内待验证 |
+| [#1727 Auto appraise Relic](https://www.nexusmods.com/dragonsdogma2/mods/1727) | 关联源码 `2df20abc`（不等同于附件版本） | 自动鉴定遗战品菜单、自动开关与立即鉴定按钮 | 部分词条已收录；游戏内待验证 |
+| [#1817 Rancor Reinforcements](https://www.nexusmods.com/dragonsdogma2/mods/1817) | 关联源码 `e27a7d46`（不等同于附件版本） | 怨念事件增援设置、部分首领生命与伤害、石柱和道具发放菜单 | 部分词条已收录；游戏内待验证 |
+| [#1969 Relic Reroll](https://www.nexusmods.com/dragonsdogma2/mods/1969) | 关联源码 `3859f3a2`（不等同于附件版本） | 仅限配置 debug_window 开启后的 REFramework 调试菜单、抽选确认与保留按钮，游戏原生鉴定界面不计入 | 部分词条已收录；游戏内待验证 |
+| [#1725 DD2 Dualsense Haptics](https://www.nexusmods.com/dragonsdogma2/mods/1725) | 关联源码 `98b8403f`（不等同于附件版本） | REFramework 内 DualSense 桥接脚本的设置入口和声音触觉开关，不含独立伴侣程序界面 | 部分词条已收录；游戏内待验证 |
+| [#422 Pretty Look Chest](https://www.nexusmods.com/dragonsdogma2/mods/422) | 关联源码 `2df20abc`（不等同于附件版本） | 宝箱外观设置菜单、模型选项，不涉及修改原 MOD 的模型资源 | 部分词条已收录；游戏内待验证 |
+| [#1729 Relic Stargaze](https://www.nexusmods.com/dragonsdogma2/mods/1729) | 关联源码 `2df20abc`（不等同于附件版本） | 鉴定预测菜单、种子覆盖、职业与来源类型筛选、数量和导出设置 | 部分词条已收录；游戏内待验证 |
+| [#2512 Hidden Numbers - Damage Meter and Enemy HP](https://www.nexusmods.com/dragonsdogma2/mods/2512) | 关联源码 `a401e9d3`（不等同于附件版本） | 仅 REFramework 中的菜单入口、打开设置按钮与改键提示，不包含通过 draw_list 绘制的独立面板 | 部分词条已收录；游戏内待验证 |
 
 <details>
 <summary>已核对但未纳入词库（12 个，不计入收录数）</summary>
@@ -425,7 +486,7 @@
 
 ## 鬼泣 5
 
-当前收录 **15 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **25 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -444,6 +505,19 @@
 | [#4973 DLSS 4.5 and FSR 3.1 and 4 with Frame Gen](https://www.nexusmods.com/devilmaycry5/mods/4973) | 关联源码 `239dc948`（不等同于附件版本） | 超分辨率开关、渲染分辨率、DLSS 模型、锐化、帧生成、运动矢量、特效遮罩及调试设置 | 部分词条已收录；游戏内待验证 |
 | [#4970 DMC5_NativeKillcam](https://www.nexusmods.com/devilmaycry5/mods/4970) | 附件 1 | 玩家与敌人镜头预设、镜头过渡、键鼠和手柄绑定、连接及按键提示、镜头测试与导出 | 部分词条已收录；游戏内待验证 |
 | [#4990 DMC reboot style based autokillcam mod](https://www.nexusmods.com/devilmaycry5/mods/4990) | 附件 1 | 自动击杀镜头的触发概率、华丽度等级、镜头选择与时长、远程击杀距离及诊断工具 | 部分词条已收录；游戏内待验证 |
+| [#4849 Replace World of V with Urizen's special move](https://www.nexusmods.com/devilmaycry5/mods/4849) | 脚本标记 v009 | 维吉尔尤里曾招式的启用开关、操作说明与启动和招式状态 | 部分词条已收录；游戏内待验证 |
+| [#4955 Play as Vergil port](https://www.nexusmods.com/devilmaycry5/mods/4955) | 脚本标记 v1.0 | 扮演维吉尔的启用开关、幻影剑、特效、魔人槽、碰撞体和版本提示 | 部分词条已收录；游戏内待验证 |
+| [#5007 ARCHLORD DANTE ADD-ON EXTRAS AND REBALANCE](https://www.nexusmods.com/devilmaycry5/mods/5007) | 附件 1 | 宗师与牛仔的 Lua 扩展菜单、真魔人槽消耗、逆向暴风雨、刻耳柏洛斯王招式特效及配色、风格界面与光环；不含未核实的原生插件菜单和动态诊断文本 | 部分词条已收录；游戏内待验证 |
+| [#5006 Dante Style Customizable HUD Colors](https://www.nexusmods.com/devilmaycry5/mods/5006) | 脚本标记 1.0 | 但丁各风格图标、魔人槽、真魔人槽与烟雾的颜色、亮度和保存设置 | 部分词条已收录；游戏内待验证 |
+| [#5005 Gunslinger Essentials - Remote Kalina plus Reverse rainstorm](https://www.nexusmods.com/devilmaycry5/mods/5005) | 附件 1 | 遥控卡琳娜安与逆向暴风雨的开关、升空高度、导弹数量、冷却和距离 | 部分词条已收录；游戏内待验证 |
+| [#5010 Power Chord - Unified Dante Style Controls](https://www.nexusmods.com/devilmaycry5/mods/5010) | 脚本标记 1.0.0 | 风格组合操作的按键、默认风格、手柄和键鼠绑定、颜色提示与切换延迟 | 部分词条已收录；游戏内待验证 |
+
+| GitHub 独立模组（点击跳转） | 固定源码提交 | 本次核对的词库范围 | 状态 |
+| --- | --- | --- | --- |
+| [EMV Engine SILVER](https://github.com/SilverEzredes/EMV-Engine-SILVER) | [`bf19509b`](https://github.com/SilverEzredes/EMV-Engine-SILVER/tree/bf19509bf3aaaa6b60d26dc255e258b203ad0b96) | 鬼泣5中的通用EMV引擎、托管对象、资源、收藏与控制台设置菜单，整仓仅计一个项目 | 部分词条已收录；游戏内待验证 |
+| [Lovense Haptics](https://github.com/EzekialSA/REFramework-LS-Plugin) | [`0824cbb4`](https://github.com/EzekialSA/REFramework-LS-Plugin/tree/0824cbb4b1b7684268395ef531365d1ca8508655) | 鬼泣5配置下的通用设备连接、强度、事件、测试、停止、诊断及设置菜单，作者将DMC5事件标为Unverified | 部分词条已收录；游戏内待验证 |
+| [DMC5 Ultrawide HUD Fix](https://github.com/sidnei-almeida/dmc5-ultrawide-fix) | [`45568619`](https://github.com/sidnei-almeida/dmc5-ultrawide-fix/tree/455686193986ef892a7bff5d599c3767e3bc125f) | DMC5专用的二维和三维界面缩放、居中、偏移与调试日志设置；作者标注战斗内3D界面效果尚未确认 | 部分词条已收录；游戏内待验证 |
+| [RELit](https://github.com/originalnicodr/RELit) | [`11231ea4`](https://github.com/originalnicodr/RELit/tree/11231ea44ffc92225e7fcf92fd7e9efb64b5f921) | 鬼泣5中可用的通用灯光设置、位置朝向、场景光源、曝光与阴影编辑菜单；排除该游戏禁用的色温、体积散射、细节阴影和注释中的光追选项 | 部分词条已收录；游戏内待验证 |
 
 <details>
 <summary>已核对但未纳入词库（2 个，不计入收录数）</summary>
@@ -459,7 +533,7 @@
 
 ## 生化危机 2 重制版
 
-当前收录 **18 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **28 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -481,6 +555,16 @@
 | [#1475 REFramework Direct2D](https://www.nexusmods.com/residentevil22019/mods/1475) | 关联源码 `0310cdd3`（不等同于附件版本） | REFramework D2D 设置面板标题、最大更新频率和脚本错误提示标题 | 部分词条已收录；游戏内待验证 |
 | [#1584 Enhanced Manual Flashlight](https://www.nexusmods.com/residentevil22019/mods/1584) | 关联源码 `4c608654`（不等同于附件版本） | 手电筒的灯光与颜色、电量条、闪烁与变暗、光束雾密度、输入方式和键鼠及手柄设置菜单 | 部分词条已收录；游戏内待验证 |
 | [#3056 Camera Controls 3.0 (Now including ADS offset and more)](https://www.nexusmods.com/residentevil22019/mods/3056) | 关联源码 `54e32f7e`（不等同于附件版本） | 镜头控制面板、常规和瞄准视野、镜头偏移、F1 至 F12 切换快捷键、三个预设槽及鼠标操作提示、重置按钮 | 部分词条已收录；游戏内待验证 |
+| [#342 Ultimate Trainer for Resident Evil 2 Remake](https://www.nexusmods.com/residentevil22019/mods/342) | 附件 2.0.3 | 终极修改器内嵌 REFramework 菜单的关于、设置存取、快捷键通知、独立窗口及搜索控件；不宣称独立原生窗口和全部修改选项已汉化 | 部分词条已收录；游戏内待验证 |
+| [#1421 _ScriptCore](https://www.nexusmods.com/residentevil22019/mods/1421) | 关联源码 `36420d37`（不等同于附件版本） | 供其他脚本调用的快捷键绑定状态、组合键、右键菜单与按键设置提示 | 部分词条已收录；游戏内待验证 |
+| [#2120 RE2R Graphics Enhancement](https://www.nexusmods.com/residentevil22019/mods/2120) | 附件 1.1.1 | 图像后期、阴影、光线追踪、实验性光照选项、参数提示和恢复默认 | 部分词条已收录；游戏内待验证 |
+| [#1391 Dynamic Weapon Profiles](https://www.nexusmods.com/residentevil22019/mods/1391) | 附件 1.0.0 | 动态武器配置和编辑窗口、弹速射程等参数、伤害、聚焦、后坐力、EX与霰弹参数（不计共用短词 Ballistics 分组） | 部分词条已收录；游戏内待验证 |
+| [#2586 REal Infinite Ammo (and instant focus)](https://www.nexusmods.com/residentevil22019/mods/2586) | 附件 1.2 | 无限弹药的启用、立即聚焦和关闭后重启提示 | 部分词条已收录；游戏内待验证 |
+| [#1768 Runner's Overlay](https://www.nexusmods.com/residentevil22019/mods/1768) | 附件 1.4.1 | 速通叠加层设置窗口的位置缩放、游戏计时、动态难度和健康状态；不涉及Direct2D自绘内容与RE3专属跳过提示 | 部分词条已收录；游戏内待验证 |
+| [#3323 RE2R Body Slide Framework](https://www.nexusmods.com/residentevil22019/mods/3323) | 附件 1.1.0 | 身体调整工作台的英文界面入口、上下半身与骨骼编辑、预设、镜像、语言和快捷键设置；不含动态骨骼名 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
+| [#2116 Disable Adaptive Difficulty](https://www.nexusmods.com/residentevil22019/mods/2116) | 关联源码 `07f9a79e`（不等同于附件版本） | 禁用动态难度的固定等级菜单与难度等级选择 | 部分词条已收录；游戏内待验证 |
+| [#2358 Enable Snap Turn and No Camera Recoil in RE2 VR](https://www.nexusmods.com/residentevil22019/mods/2358) | 关联源码 `82837d11`（不等同于附件版本） | VR 定角转身菜单、转身角度、回中阈值、镜头后坐力和俯仰复位 | 部分词条已收录；游戏内待验证 |
+| [#2416 RE2 Turn Speed Wider Adjustment](https://www.nexusmods.com/residentevil22019/mods/2416) | 关联源码 `82837d11`（不等同于附件版本） | 转向速度调整菜单与倍率 | 部分词条已收录；游戏内待验证 |
 
 <details>
 <summary>已核对但未纳入词库（1 个，不计入收录数）</summary>
@@ -495,7 +579,7 @@
 
 ## 生化危机 3 重制版
 
-当前收录 **11 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **21 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -510,12 +594,22 @@
 | [#895 Adaptive Difficulty Selector](https://www.nexusmods.com/residentevil32020/mods/895) | 附件 1.0 | 自适应难度等级面板、五档难度的滑块及保存设置按钮 | 部分词条已收录；游戏内待验证 |
 | [#894 Dynamic Weapon Profiles](https://www.nexusmods.com/residentevil32020/mods/894) | 附件 1.0.0 | 动态武器配置菜单、武器选择、配置编辑器、伤害、霰弹、榴弹、地雷弹及后坐力等参数和操作提示 | 部分词条已收录；游戏内待验证 |
 | [#1634 RE3R DLSS RR and FSR 3.1 and 4 with Frame Gen](https://www.nexusmods.com/residentevil32020/mods/1634) | 关联源码 `a2c03d30`（不等同于附件版本） | RE3DLSS 设置、状态和高级选项中的超分辨率、光线重建、路径追踪、帧生成控件、悬停说明及部分运行提示 | 部分词条已收录；游戏内待验证 |
+| [#904 _ScriptCore](https://www.nexusmods.com/residentevil32020/mods/904) | 关联源码 `36420d37`（不等同于附件版本） | 供 RE3 脚本调用的快捷键绑定控件、绑定状态、悬停提示、清空、恢复默认和组合键选项 | 部分词条已收录；游戏内待验证 |
+| [#1650 RE 3 Co-op - Local Split Screen - AI Partner - Co-op Mercenaries](https://www.nexusmods.com/residentevil32020/mods/1650) | 附件 1.4.1 | REFramework 开发工具菜单中的日志、角色、射击、开门、救援、分屏、镜头、准星与物品栏选项，仅覆盖内置语言选择为英语时的已核对固定文字；F2 自绘主菜单不计 | 部分词条已收录；游戏内待验证 |
+| [#1647 Wardrobe](https://www.nexusmods.com/residentevil32020/mods/1647) | 附件 2.0 | 衣橱窗口、服装和附加项、面部和发型，以及游戏服装菜单的相关设置和调试按钮 | 部分词条已收录；游戏内待验证 |
+| [#1394 Shoulder Swap](https://www.nexusmods.com/residentevil32020/mods/1394) | 附件 3 | 换肩设置、键鼠和手柄绑定、瞄准条件及射线目标距离 | 部分词条已收录；游戏内待验证 |
+| [#1135 Debug Info](https://www.nexusmods.com/residentevil32020/mods/1135) | 附件 1.0 | 调试信息菜单、叠加层开关和坐标、场景信息的输入与复制 | 部分词条已收录；游戏内待验证 |
+| [#1527 Universal Dynamic Control Remapper](https://www.nexusmods.com/residentevil32020/mods/1527) | 附件 3.0 | 手柄动作重映射、原生扳机模式、按键、语言及配置保存与载入 | 部分词条已收录；游戏内待验证 |
+| [#1605 Weapon Interface Repositioner](https://www.nexusmods.com/residentevil32020/mods/1605) | 附件 4.0 | 武器快捷界面的位置、预览、经典界面样式与配置按钮 | 部分词条已收录；游戏内待验证 |
+| [#1369 Enable Snap or Better Smooth Turn in RE3 VR](https://www.nexusmods.com/residentevil32020/mods/1369) | 关联源码 `82837d11`（不等同于附件版本） | VR 定角转身菜单、转身角度、回中阈值、镜头后坐力和俯仰复位 | 部分词条已收录；游戏内待验证 |
+| [#1391 RE3 Turn Speed Wider Adjustment](https://www.nexusmods.com/residentevil32020/mods/1391) | 关联源码 `82837d11`（不等同于附件版本） | 转向速度调整菜单与倍率 | 部分词条已收录；游戏内待验证 |
+| [#1696 Faster Reload](https://www.nexusmods.com/residentevil32020/mods/1696) | 附件 1 | 快速装填模组的启用开关与装填速度倍率 | 部分词条已收录；游戏内待验证 |
 
 <a id="residentevilvillage"></a>
 
 ## 生化危机 8：村庄
 
-当前收录 **11 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **21 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -530,12 +624,22 @@
 | [#328 Effect Remover](https://www.nexusmods.com/residentevilvillage/mods/328) | 附件 1.1.0 | 特效设置菜单及颜色校正、镜头畸变、雾化、胶片颗粒、径向模糊和黑白滤镜等开关 | 部分词条已收录；游戏内待验证 |
 | [#731 hexunknow Cheat Menu - RE8 Village](https://www.nexusmods.com/residentevilvillage/mods/731) | 附件 2.0 | 修改器菜单、玩家与武器选项、瞄准与透视设置、移动、金钱、合成、快捷键、配置和诊断面板 | 部分词条已收录；游戏内待验证 |
 | [#871 RE8 DLSS RR and FSR 3.1 and 4 with Frame Gen](https://www.nexusmods.com/residentevilvillage/mods/871) | 关联源码 `9fcb59ab`（不等同于附件版本） | VillageDLSS 的超分辨率、光线重建、帧生成、特效遮罩、部分状态提示和悬浮说明 | 部分词条已收录；游戏内待验证 |
+| [#663 REVillage Graphics Enhancement](https://www.nexusmods.com/residentevilvillage/mods/663) | 附件 1.0 | 画质增强设置中的后期处理、阴影、细节剔除、光追质量、反射与体积雾菜单和实验选项 | 部分词条已收录；游戏内待验证 |
+| [#398 Adaptive Difficulty Selector](https://www.nexusmods.com/residentevilvillage/mods/398) | 附件 1.0 | 四档游戏难度对应的动态难度等级滑块及保存按钮 | 部分词条已收录；游戏内待验证 |
+| [#628 RE8 Save Load Tool](https://www.nexusmods.com/residentevilvillage/mods/628) | 附件 1.0.0 | 快速自动存档、调用游戏存读档界面、独立窗口、快捷键与窗口停靠设置 | 部分词条已收录；游戏内待验证 |
+| [#886 RE8 Explorer - Item and Collectible Markers](https://www.nexusmods.com/residentevilvillage/mods/886) | 附件 1.0.15 | 英文模式下的探索物品筛选、图标数量、范围、布局、文档筛选与日志设置；不包含Direct2D独立绘制的场景标记和动态统计 | 部分词条已收录；游戏内待验证 |
+| [#730 Enable Snap turn or better smooth turn in RE8 VR](https://www.nexusmods.com/residentevilvillage/mods/730) | 关联源码 `bd069e85`（不等同于附件版本） | VR 移动增强菜单，含分段转向、摇杆阈值、平滑转向速度和可选的旋转中心校正 | 部分词条已收录；游戏内待验证 |
+| [#904 True Aim - RE8 BIOHAZARD](https://www.nexusmods.com/residentevilvillage/mods/904) | 附件 1.2 | 机械瞄具开关、各武器镜头偏移、后坐力抖动、视野角度、枪口发射、斜持瞄准、转场与快捷键菜单，诊断标题和固定按钮；不承诺动态数据与独立绘制 | 部分词条已收录；游戏内待验证 |
+| [#787 Journal Notification](https://www.nexusmods.com/residentevilvillage/mods/787) | 关联源码 `6dbfdf50`（不等同于附件版本） | 日志通知设置菜单，含日记、文件、配方和提示的通知开关、显示条件及淡入淡出时间 | 部分词条已收录；游戏内待验证 |
+| [#841 Universal Dynamic Control Remapper](https://www.nexusmods.com/residentevilvillage/mods/841) | 附件 3.0 | 英文模式的角色操作配置、实体按键重映射、原生扳机模式、保存与读取配置，含主线、佣兵与萝丝魅影角色配置；Reload选项仍可能显示旧全局译文，不计为本项准确译文 | 部分词条已收录；游戏内待验证 |
+| [#914 Weapon Interface Repositioner](https://www.nexusmods.com/residentevilvillage/mods/914) | 附件 2.0 | 第一与第三人称武器界面位置、预览、保存和恢复原版位置设置 | 部分词条已收录；游戏内待验证 |
+| [#919 Weapon Shadow Switcher - RE8 BIOHAZARD](https://www.nexusmods.com/residentevilvillage/mods/919) | 附件 1 | 武器阴影和手臂阴影开关、诊断菜单与报告导出 | 部分词条已收录；游戏内待验证 |
 
 <a id="residentevil7"></a>
 
 ## 生化危机 7
 
-当前收录 **21 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **31 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -560,12 +664,22 @@
 | [#131 REFramework Direct2D](https://www.nexusmods.com/residentevil7/mods/131) | 关联源码 `0310cdd3`（不等同于附件版本） | REFramework D2D 设置面板标题、最大更新频率滑块和脚本错误提示标题 | 部分词条已收录；游戏内待验证 |
 | [#231 RE7 Cutscene Skipper Fixed](https://www.nexusmods.com/residentevil7/mods/231) | 附件 1.1 | 过场跳过修复版的启用开关、自动跳过、悬浮说明与空格键跳过提示 | 部分词条已收录；游戏内待验证 |
 | [#267 Enable Snap Turn or Better Smooth Turn in RE7 VR](https://www.nexusmods.com/residentevil7/mods/267) | 关联源码 `bd069e85`（不等同于附件版本） | VR 移动增强菜单，含分段转向、摇杆阈值、平滑转向速度和可选的旋转中心校正 | 部分词条已收录；游戏内待验证 |
+| [#306 Better Flashlight](https://www.nexusmods.com/residentevil7/mods/306) | 附件 1 | 手电开关状态、亮度、照明半径、范围与重置设置 | 部分词条已收录；游戏内待验证 |
+| [#357 RE7 Optimization and Quality of Life Master Suite (DX12)](https://www.nexusmods.com/residentevil7/mods/357) | 附件 2.3.1 | 优化与画面增强的预设、VRS、抗锯齿、镜头、曝光、帧率和脚本内存设置；含原包中的西班牙语标签 | 部分词条已收录；游戏内待验证 |
+| [#354 RE7 Move Speed Modifier](https://www.nexusmods.com/residentevil7/mods/354) | 附件 1 | 基础与下蹲移动倍率、临时加速按键、预设、状态提示和诊断入口 | 部分词条已收录；游戏内待验证 |
+| [#348 Dodge mod - RE7 BIOHAZARD](https://www.nexusmods.com/residentevil7/mods/348) | 附件 1.1 | 闪避距离、时长、冷却、限制条件、键鼠与手柄操作、左右校准和设置重置 | 部分词条已收录；游戏内待验证 |
+| [#372 Perfect Block - RE7 BIOHAZARD](https://www.nexusmods.com/residentevil7/mods/372) | 附件 1.1 | 完美格挡的启用、判定窗口、重置及诊断记录控件 | 部分词条已收录；游戏内待验证 |
+| [#318 Universal Dynamic Control Remapper](https://www.nexusmods.com/residentevil7/mods/318) | 附件 3.0 | 动态操作改键的语言、原生扳机模式、动作列表及保存和载入配置 | 部分词条已收录；游戏内待验证 |
+| [#278 RE7 Turn Speed Wider Adjustment](https://www.nexusmods.com/residentevil7/mods/278) | 附件 1 | 转向速度设置入口和倍率控件，按 RE7 游戏区核对同作者脚本 | 部分词条已收录；游戏内待验证 |
+| [#356 Discard anything](https://www.nexusmods.com/residentevil7/mods/356) | 附件 1.4 | 丢弃任意物品的启用、载入提示、手动挂钩和类信息导出操作 | 部分词条已收录；游戏内待验证 |
+| [#344 RE7 auto-exposure control (eye adaptation)](https://www.nexusmods.com/residentevil7/mods/344) | 附件 1 | 曝光修复的参考曝光值、明暗适应速度、曝光范围与固定曝光设置 | 部分词条已收录；游戏内待验证 |
+| [#384 Real Ammo - RE7 BIOHAZARD](https://www.nexusmods.com/residentevil7/mods/384) | 附件 1 | 真实弹药的启用、诊断入口与日志保存按钮 | 部分词条已收录；游戏内待验证 |
 
 <a id="monsterhunterstories3twistedreflection"></a>
 
 ## 怪物猎人物语 3
 
-当前收录 **35 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **39 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -604,9 +718,13 @@
 | [#219 Ultimate Egg Editor](https://www.nexusmods.com/monsterhunterstories3twistedreflection/mods/219) | 附件 1.3.0 | 英文界面分支（原模组内置中文）的菜单语言、拾蛋因子预览、巢穴事件、蛋品质、继续搜寻、随机因子数量与等级、恢复默认设置 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
 | [#221 Auto Bingo](https://www.nexusmods.com/monsterhunterstories3twistedreflection/mods/221) | 附件 1.0.0 | 自动宾果英文界面分支（原模组内置中文）的显示语言、启用开关、每帧计算时限、切换结果、还原排列、计算状态和诊断提示 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
 | [#228 MHS3 Damage Multiplier](https://www.nexusmods.com/monsterhunterstories3twistedreflection/mods/228) | 附件 1 | 伤害倍率菜单标题、F8 启用开关、造成与受到伤害的倍率滑块、处理方式选择 | 部分词条已收录；游戏内待验证 |
+| [#220 Battle Animation Speed and Cutscene Pause](https://www.nexusmods.com/monsterhunterstories3twistedreflection/mods/220) | 附件 1.2.0 | 战斗加速倍率选择、普通战斗入场与结算加速、过场暂停、语言和诊断设置（已核当前主文件 1.2.0） | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
+| [#230 Adjustable number](https://www.nexusmods.com/monsterhunterstories3twistedreflection/mods/230) | 附件 1 | 玩家技能强化面板入口、敌人生命值倍率与大型怪物筛选、随行兽羁绊加成的英文设置；原生消息表不计入 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
+| [#232 MHS3 Egg Randomizer](https://www.nexusmods.com/monsterhunterstories3twistedreflection/mods/232) | 附件 1 | 巢穴蛋、孵化及基因随机化开关、蛋箱批量随机、基因修改二次确认、撤销与安全提示 | 部分词条已收录；游戏内待验证 |
+| [#229 MHS3 On-Screen Controls HUD](https://www.nexusmods.com/monsterhunterstories3twistedreflection/mods/229) | 附件 1 | 屏幕操作指南的 14 条固定 Xbox 按键及功能说明；依赖本轮新增宿主 draw.text 翻译，作者的固定位置布局未作游戏内验证 | 部分词条已收录；游戏内待验证 |
 
 <details>
-<summary>已核对但未纳入词库（10 个，不计入收录数）</summary>
+<summary>已核对但未纳入词库（9 个，不计入收录数）</summary>
 
 | 模组（点击前往 N 网） | 未收录原因 |
 | --- | --- |
@@ -619,7 +737,6 @@
 | [Remove Ratha](https://www.nexusmods.com/monsterhunterstories3twistedreflection/mods/143) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
 | [No Battle Partner](https://www.nexusmods.com/monsterhunterstories3twistedreflection/mods/160) | 已保存源码未证实有可进入宿主ImGui翻译入口的设置界面；不以数据修改、游戏原生GUI或D2D显示计入。 |
 | [Normal Monsties Size](https://www.nexusmods.com/monsterhunterstories3twistedreflection/mods/172) | 已核原包实现清单，未发现可进入宿主ImGui翻译入口的设置源码；不以数据/资源包计收录。 |
-| [Battle Animation Speed and Cutscene Pause](https://www.nexusmods.com/monsterhunterstories3twistedreflection/mods/220) | 界面存在，但未确认有需新增的完整固定英文叶子；内置中文、纯ID、技术缩写不凑词库收录数。 |
 
 </details>
 
@@ -627,7 +744,7 @@
 
 ## 鬼武者：剑之道
 
-当前收录 **44 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **54 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -655,18 +772,18 @@
 | [#106 Instant Bow Charge](https://www.nexusmods.com/onimushawayofthesword/mods/106) | 附件 1.1.0 | 蓄力速度、重置与诊断信息 | 部分词条已收录；游戏内待验证 |
 | [#111 Fast Travel Anywhere](https://www.nexusmods.com/onimushawayofthesword/mods/111) | 附件 0.1.7 | 设置界面已核实文本：启用、启用静态候选剧情保护、如果普通任务中“移动”被错误禁用，请关闭此选项。 | 部分词条已收录；游戏内待验证 |
 | [#117 Issen Frame Data HUD](https://www.nexusmods.com/onimushawayofthesword/mods/117) | 附件 1 | 设置界面已核实文本：请输入有效数字。、启用模组、显示模式 | 部分词条已收录；游戏内待验证 |
-| [#122 Enhanced Oni Vision - Adjustable Range and Duration](https://www.nexusmods.com/onimushawayofthesword/mods/122) | 附件 1.1.2 | 鬼视范围与持续时间。按更新说明补译预设和诊断按钮，新版原包待核对 | 部分词条已收录；游戏内待验证 |
-| [#123 Faster Interactions - Doors Chests Ladders and Elevators](https://www.nexusmods.com/onimushawayofthesword/mods/123) | 附件 1.1.3 | 开箱、开门与攀爬速度。按更新说明补译预设和诊断按钮，新版原包待核对 | 部分词条已收录；游戏内待验证 |
-| [#126 Fast Travel to Mirrors and Collectible Reveal](https://www.nexusmods.com/onimushawayofthesword/mods/126) | 附件 1.3.1 | 地图快速旅行和标记。按更新说明补译诊断按钮，新版原包待核对 | 部分词条已收录；游戏内待验证 |
-| [#133 Oni Armament Control and Reflex Gauge](https://www.nexusmods.com/onimushawayofthesword/mods/133) | 附件 1.1.6 | 鬼武者变身与强化时长。按更新说明补译诊断按钮，新版原包待核对 | 部分词条已收录；游戏内待验证 |
-| [#134 Yorimasa Shop Restock](https://www.nexusmods.com/onimushawayofthesword/mods/134) | 附件 1.1.0 | 商店补货。按更新说明补译诊断按钮，新版原包待核对 | 部分词条已收录；游戏内待验证 |
+| [#122 Enhanced Oni Vision - Adjustable Range and Duration](https://www.nexusmods.com/onimushawayofthesword/mods/122) | 附件 1.2.0 | 鬼视的脉冲与道具检测范围、图标时长、冷却、鬼感、高亮淡出、扩散与拾取范围、预设、复位和帮助提示 | 部分词条已收录；游戏内待验证 |
+| [#123 Faster Interactions - Doors Chests Ladders and Elevators](https://www.nexusmods.com/onimushawayofthesword/mods/123) | 附件 1.2.0 | 交互总速度、鬼筋障碍、门、宝箱、梯子、低矮通道、狭缝及升降梯的独立速度、预设、灰置原因和帮助提示 | 部分词条已收录；游戏内待验证 |
+| [#126 Fast Travel to Mirrors and Collectible Reveal](https://www.nexusmods.com/onimushawayofthesword/mods/126) | 附件 1.4.0 | 地图确认键传送、二次确认、地图提示、收集品揭示、区域与隐藏宝箱选项、揭示撤销、实验传送参数和提示位置 | 部分词条已收录；游戏内待验证 |
+| [#133 Oni Armament Control and Reflex Gauge](https://www.nexusmods.com/onimushawayofthesword/mods/133) | 附件 1.2.0 | 鬼之武具消耗与回复、R1 技能持续时间、烈焰状态增长与消耗、精准闪避攻击槽、分组预设、复位及灰置原因 | 部分词条已收录；游戏内待验证 |
+| [#134 Yorimasa Shop Restock](https://www.nexusmods.com/onimushawayofthesword/mods/134) | 附件 1.2.0 | 赖政商店补货、库存 99、价格 1 魂、状态提示、日志及默认设置 | 部分词条已收录；游戏内待验证 |
 | [#137 Onimusha DualSense Haptics](https://www.nexusmods.com/onimushawayofthesword/mods/137) | 附件 1.3.1 | 设置界面已核实文本：鬼武者 DualSense 1.3.1、启用触觉反馈连接、需保持 Start-Mod.cmd 运行。 | 部分词条已收录；游戏内待验证 |
 | [#145 Minimum Issen Window](https://www.nexusmods.com/onimushawayofthesword/mods/145) | 附件 0.2 | 设置界面已核实文本：启用、将大于0且低于此值的反击一闪窗口提高到此值。、最小一闪判定窗口 | 部分词条已收录；游戏内待验证 |
 | [#164 Replace Chain Issen Ender](https://www.nexusmods.com/onimushawayofthesword/mods/164) | 附件 3 | 设置界面已核实文本：连锁一闪编辑、启用、当前功能未生效，游戏可能已更新。 | 部分词条已收录；游戏内待验证 |
 | [#181 Unlimited Chain Issen](https://www.nexusmods.com/onimushawayofthesword/mods/181) | 附件 1.3 | 设置界面已核实文本：无限连锁一闪、启用、重复选择目标（再次攻击全部目标） | 部分词条已收录；游戏内待验证 |
 | [#197 bishamon sword unlock - gives better issen](https://www.nexusmods.com/onimushawayofthesword/mods/197) | 附件 3 | 设置界面已核实文本：仅解锁毗沙门剑 1.0.3、仅执行解锁，不提供保存按钮，也不会请求保存游戏。、解锁毗沙门剑后，请通过游戏的武器菜单装备。 | 部分词条已收录；游戏内待验证 |
-| [#203 Auto Collect - Overworld Items](https://www.nexusmods.com/onimushawayofthesword/mods/203) | 附件 1.0.4 | 自动拾取范围。按更新说明补译预设和诊断按钮，新版原包待核对 | 部分词条已收录；游戏内待验证 |
-| [#205 Item and Charm Spawner](https://www.nexusmods.com/onimushawayofthesword/mods/205) | 附件 1.1.0 | 道具与护符菜单。按更新说明补译诊断按钮，新版原包待核对 | 部分词条已收录；游戏内待验证 |
+| [#203 Auto Collect - Overworld Items](https://www.nexusmods.com/onimushawayofthesword/mods/203) | 附件 1.1.0 | 自动拾取半径、采集点与道具、鬼灯草和普通宝箱、屏幕内限制、战斗暂停、重试间隔及预设 | 部分词条已收录；游戏内待验证 |
+| [#205 Item and Charm Spawner](https://www.nexusmods.com/onimushawayofthesword/mods/205) | 附件 1.2.0 | 道具与护符生成菜单、分类、搜索、数量、持有数刷新、护符等级与移除、保存警告和帮助提示 | 部分词条已收录；游戏内待验证 |
 | [#233 Better Shooting Distance And Obstacle Penetration](https://www.nexusmods.com/onimushawayofthesword/mods/233) | 附件 0.2 | 设置界面已核实文本：启用、延长弓箭射程，不改变锁定和目标捕获功能。、除非启用可选的穿透功能，否则仍进行原版地形检查。 | 部分词条已收录；游戏内待验证 |
 | [#83 Minimap](https://www.nexusmods.com/onimushawayofthesword/mods/83) | 关联源码 `db9cf45c`（不等同于附件版本） | 小地图设置、缩放与边距、鬼墙和宝箱等标记开关 | 部分词条已收录；游戏内待验证 |
 | [#49 Auto Loot](https://www.nexusmods.com/onimushawayofthesword/mods/49) | 关联源码 `db9cf45c`（不等同于附件版本） | 自动搜刮设置、采集点与散落物品、鬼灯草、普通宝箱和拾取距离 | 部分词条已收录；游戏内待验证 |
@@ -675,6 +792,16 @@
 | [#96 Fast Interact](https://www.nexusmods.com/onimushawayofthesword/mods/96) | 关联源码 `db9cf45c`（不等同于附件版本） | 快速互动设置、互动速度与鬼墙、门、宝箱、升降梯、狛犬、梯子的加速开关 | 部分词条已收录；游戏内待验证 |
 | [#361 Unlock All Cosmetics](https://www.nexusmods.com/onimushawayofthesword/mods/361) | 附件 1.1 | 解锁外观菜单、个人和系统存档备份确认、刀剑和羽织及服装的分项解锁、日志窗口与停靠按钮 | 部分词条已收录；游戏内待验证 |
 | [#407 Texture Budget Fix - Blurry Textures on Low VRAM (REFramework)](https://www.nexusmods.com/onimushawayofthesword/mods/407) | 关联源码 `0712d99a`（不等同于附件版本） | 纹理显存预算修复菜单、NPC 模型和场景加载、纹理释放、显存上限及诊断报告选项 | 部分词条已收录；游戏内待验证 |
+| [#94 Instant Parry and Guard Cancel](https://www.nexusmods.com/onimushawayofthesword/mods/94) | 附件 1.3.1 | 弹反、反击一闪、精准闪避、反抓取的输入间隔和判定窗口、取消动作与按住防御辅助、预设及诊断设置 | 部分词条已收录；游戏内待验证 |
+| [#51 Red HP Bar](https://www.nexusmods.com/onimushawayofthesword/mods/51) | 关联源码 `db9cf45c`（不等同于附件版本） | 生命条与耐力条的颜色、纹理显示和重置设置 | 部分词条已收录；游戏内待验证 |
+| [#115 Open The Door](https://www.nexusmods.com/onimushawayofthesword/mods/115) | 关联源码 `db9cf45c`（不等同于附件版本） | 单向门、锁门、鬼壁及机关门的分类开关与重置 | 部分词条已收录；游戏内待验证 |
+| [#114 Go Through Door](https://www.nexusmods.com/onimushawayofthesword/mods/114) | 关联源码 `db9cf45c`（不等同于附件版本） | 穿门功能的设置入口和默认快捷键按钮 | 部分词条已收录；游戏内待验证 |
+| [#104 Configurable Bow Charge Speed](https://www.nexusmods.com/onimushawayofthesword/mods/104) | 附件 1 | 弓箭蓄力速度、原版与 1.25 倍预设、启用开关及固定倍率说明 | 部分词条已收录；游戏内待验证 |
+| [#120 Force Button Prompts (KBM or Controller)](https://www.nexusmods.com/onimushawayofthesword/mods/120) | 附件 2.0 | 强制键盘鼠标或手柄按键图标及跟随游戏模式 | 部分词条已收录；游戏内待验证 |
+| [#170 Hide RE Engine HUD Elements](https://www.nexusmods.com/onimushawayofthesword/mods/170) | 关联源码 `d8364c9e`（不等同于附件版本） | 界面元素查找、隐藏列表、闪烁定位、分享导入、查找与游玩模式及帮助提示；独立 draw 提示不计入 | 部分词条已收录；游戏内待验证 |
+| [#214 Musashi's Battle Record](https://www.nexusmods.com/onimushawayofthesword/mods/214) | 附件 1 | 格挡、闪避、一闪和击杀的本次与累计统计表头、显示开关、保存和重置 | 部分词条已收录；游戏内待验证 |
+| [#86 Soul Boost Control](https://www.nexusmods.com/onimushawayofthesword/mods/86) | 附件 0.1.0 | 气焰槽积累倍率、持续时间与永久状态、语言和兼容提示的英文界面 | 部分词条已收录；含 Mod 内置中文；游戏内待验证 |
+| [#333 OnimushaMC - Minecraft in Onimusha](https://www.nexusmods.com/onimushawayofthesword/mods/333) | 关联源码 `9770ba80`（不等同于附件版本） | MC 模式的桥接开关、对敌伤害倍率、自动保存说明和原生碰撞注册状态 | 部分词条已收录；游戏内待验证 |
 
 <details>
 <summary>已核对但未纳入词库（10 个，不计入收录数）</summary>
@@ -698,7 +825,7 @@
 
 ## 丧尸围城 豪华复刻版
 
-当前收录 **13 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **23 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -711,10 +838,23 @@
 | [#181 TRUE FPS MOD](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/181) | 页面标记 1；附件版本未核实 | 第一人称镜头、身体跟随、头部隐藏与恢复默认 | 部分词条已收录；游戏内待验证 |
 | [#1 _ScriptCore](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/1) | 关联源码 `36420d37`（不等同于附件版本） | 快捷键绑定状态按钮、悬停提示、右键清空与恢复默认值、组合键开关 | 部分词条已收录；游戏内待验证 |
 | [#192 Classic Warm Lighting (REFramework)](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/192) | 附件 3 | 独立版经典光照开关、对比度、阴影、暖色调、恢复调色默认值与保存诊断信息 | 部分词条已收录；游戏内待验证 |
-| [#202 First Person Plus - TrueFPS (REFramework)](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/202) | 附件 10 | 第一人称改进版拍照修复、移动和镜头设置、抓取视角、交互提示、人物标记、头部阴影与镜头淡出 | 部分词条已收录；游戏内待验证 |
-| [#196 Movement Control  (REFramework)](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/196) | 附件 3 | 键鼠与手柄移动说明、切换冲刺、步行速度上限、动画倍率和保存状态报告 | 部分词条已收录；游戏内待验证 |
-| [#195 No Breathing SFX (REFramework)](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/195) | 附件 1 | 弗兰克呼吸声屏蔽开关、加载状态与保存诊断信息 | 部分词条已收录；游戏内待验证 |
+| [#202 First Person Plus - TrueFPS (REFramework)](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/202) | 附件 12 | 第一人称拍照修复、移动与镜头、场景与交互标记、头部阴影、镜头淡出、动作与衣领遮挡校正、倒地视角锁定；按附件 12、脚本 1.3.29 核对 | 部分词条已收录；游戏内待验证 |
+| [#196 Movement Control  (REFramework)](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/196) | 附件 4 | 原版与现代手柄布局两种互斥方案的移动设置、切换冲刺、步行速度上限、动画倍率和保存状态；附件 4、脚本 1.0.13 | 部分词条已收录；游戏内待验证 |
+| [#195 No Breathing SFX (REFramework)](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/195) | 附件 2 | 弗兰克呼吸声屏蔽开关、加载状态与保存诊断；附件 2、脚本 0.6.1 | 部分词条已收录；游戏内待验证 |
 | [#203 Lag Speedup Fix](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/203) | 附件 2 | 卡顿后异常加速修复的菜单标题、跑步动作恢复说明、保护开关、运行状态与保存报告按钮 | 部分词条已收录；游戏内待验证 |
+| [#193 Classic Zombie Audio (REFramework)](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/193) | 脚本标记 5.2.1 | 僵尸呼吸声开关、音量与范围、试听、耗时计数重置和运行状态 | 部分词条已收录；游戏内待验证 |
+| [#194 REFramework Streamlined Startup](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/194) | 脚本标记 1.0.0 | 启动后短时显示的 Insert 键提示，依赖本前置新增 draw.text 翻译；仅固定提示，布局待游戏内实测 | 部分词条已收录；游戏内待验证 |
+| [#204 Improved Combat FX](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/204) | 脚本标记 1.0.8 | 近战伤害平衡、分级硬直、蓄力识别、击倒类别与诊断工具 | 部分词条已收录；游戏内待验证 |
+| [#201 No Vignette (REFramework)](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/201) | 脚本标记 0.1.1 | 暗角关闭开关、诊断报告和渲染状态 | 部分词条已收录；游戏内待验证 |
+| [#197 No Cultists (REFramework)](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/197) | 脚本标记 1.1.0 | 邪教徒替换、邪教支线时机屏蔽、诊断保存及状态说明 | 部分词条已收录；游戏内待验证 |
+| [#205 REFramework Script Cache](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/205) | 脚本标记 1.0.0 | 脚本缓存开关、重复 SDK 查询复用与计数重置 | 部分词条已收录；游戏内待验证 |
+| [#198 Modern Controller Layout (REFramework)](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/198) | 脚本标记 1.0.12 | 现代手柄按键开关、布局说明与保存、步行速度及冲刺设置 | 部分词条已收录；游戏内待验证 |
+| [#179 Crash Button](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/179) | 附件 1 | 崩溃测试菜单入口及触发按钮文字 | 部分词条已收录；游戏内待验证 |
+| [#206 Audible Space Rider Rollercoaster (REFramework)](https://www.nexusmods.com/deadrisingdeluxeremaster/mods/206) | 脚本标记 1.0.1 | 过山车音量、车站音乐与音量、设置保存和运行状态 | 部分词条已收录；游戏内待验证 |
+
+| GitHub 独立模组（点击跳转） | 固定源码提交 | 本次核对的词库范围 | 状态 |
+| --- | --- | --- | --- |
+| [Lovense Haptics](https://github.com/EzekialSA/REFramework-LS-Plugin) | [`0824cbb4`](https://github.com/EzekialSA/REFramework-LS-Plugin/tree/0824cbb4b1b7684268395ef531365d1ca8508655) | DRDR 的通用设备连接、强度、持续时间、测试、停止、诊断与设置菜单；作者将本作事件配置标为 Unverified，未承诺游戏事件与硬件输出正确 | 部分词条已收录；游戏内待验证 |
 
 <details>
 <summary>已核对但未纳入词库（5 个，不计入收录数）</summary>
@@ -733,7 +873,7 @@
 
 ## 识质存在
 
-当前收录 **7 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **17 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
@@ -744,42 +884,78 @@
 | [#167 Diana Character Parts Toggle](https://www.nexusmods.com/pragmata/mods/167) | 附件 1 | 角色部件显示菜单、三个显示开关与目标角色标识 | 部分词条已收录；游戏内待验证 |
 | [#60 Pragmata Graphics Enhancement](https://www.nexusmods.com/pragmata/mods/60) | 附件 1.3 | 画质增强菜单、阴影与反射、体积雾、光追和路径追踪、预设、配置存取及悬停说明 | 部分词条已收录；游戏内待验证 |
 | [#201 Respawn At Last Checkpoint](https://www.nexusmods.com/pragmata/mods/201) | 关联源码 `5f605a93`（不等同于附件版本） | 检查点复活菜单、复活时恢复出发前的武器配置和补满侵入条的开关 | 部分词条已收录；游戏内待验证 |
+| [#188 Modular Outfits](https://www.nexusmods.com/pragmata/mods/188) | 附件 1.5.0 | 服装部件菜单、角色与模式、物理暂停、染色层级、预设及加载提示；材质变量和自定义名称不计 | 部分词条已收录；游戏内待验证 |
+| [#126 PRAGMATA Infinite Health and Infinite Ammo Trainer](https://www.nexusmods.com/pragmata/mods/126) | 附件 1 | 生命与弹药开关、修改器窗口及作者署名 | 部分词条已收录；游戏内待验证 |
+| [#66 Combat Modifier](https://www.nexusmods.com/pragmata/mods/66) | 附件 1 | 战斗开关、终结技槽积累、状态积累倍率及重置提示 | 部分词条已收录；游戏内待验证 |
+| [#94 Disable Post-Processing Effects](https://www.nexusmods.com/pragmata/mods/94) | 关联源码 `6c6e37da`（不等同于附件版本） | Lua 版后期特效菜单、抗锯齿、锐化、曝光、亮度、色彩及设置重置提示 | 部分词条已收录；游戏内待验证 |
+| [#8 HUD Controls](https://www.nexusmods.com/pragmata/mods/8) | 附件 1.3.0 | 界面项目、显隐规则、过渡、位置、热键与设置帮助菜单 | 部分词条已收录；游戏内待验证 |
+| [#38 Pragmata FOV Changer](https://www.nexusmods.com/pragmata/mods/38) | 附件 1.0.0 | 视野角度开关、滑块、恢复按钮及固定错误和裁切提示 | 部分词条已收录；游戏内待验证 |
+| [#71 Custom Camera Tweaks](https://www.nexusmods.com/pragmata/mods/71) | 附件 1.0 | 镜头高度、左右与远近偏移、方向提示及保存重置菜单 | 部分词条已收录；游戏内待验证 |
+| [#179 Analog Stick Hacking](https://www.nexusmods.com/pragmata/mods/179) | 关联源码 `5f605a93`（不等同于附件版本） | 摇杆侵入菜单与侵入移动间隔调节 | 部分词条已收录；游戏内待验证 |
+| [#245 Infinite Ammo Regen - Guns Never Removed - Weapon Upgrades - Secondary weapons behave as Primary weapon](https://www.nexusmods.com/pragmata/mods/245) | 附件 1 | 武器再生总开关、界面、成长曲线、击杀计数及设置保存菜单；单武器动态名称不计 | 部分词条已收录；游戏内待验证 |
+| [#243 Pragmata Thruster Tuner](https://www.nexusmods.com/pragmata/mods/243) | 附件 2 | 推进器容量倍率、开关、日志、保存及重新应用菜单 | 部分词条已收录；游戏内待验证 |
 
 <a id="apollojusticeaceattorneytrilogy"></a>
 
 ## 逆转裁判 456 王泥喜精选集
 
-当前收录 **2 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **3 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
 | [#13 Apollo Justice Lovense Plugin](https://www.nexusmods.com/apollojusticeaceattorneytrilogy/mods/13) | 附件 3 | 设置界面已核实文本：启用、强度、持续时间（秒） | 部分词条已收录；游戏内待验证 |
 | [#23 3DS Content - Asinine Attorney and Basara Costumes](https://www.nexusmods.com/apollojusticeaceattorneytrilogy/mods/23) | 附件 1 | 逆转剧场短篇与战国 BASARA 联动服装两个脚本菜单、短篇入口提示、服装菜单等待提示及两处日志开关 | 部分词条已收录；游戏内待验证 |
 
+| GitHub 独立模组（点击跳转） | 固定源码提交 | 本次核对的词库范围 | 状态 |
+| --- | --- | --- | --- |
+| [EMV Engine SILVER](https://github.com/SilverEzredes/EMV-Engine-SILVER) | [`bf19509b`](https://github.com/SilverEzredes/EMV-Engine-SILVER/tree/bf19509bf3aaaa6b60d26dc255e258b203ad0b96) | EMV 工具集的引擎、对象、资源、收藏与控制台设置菜单（整仓仅计一个项目） | 部分词条已收录；游戏内待验证 |
+
 <a id="kunitsugamipathofthegoddess"></a>
 
 ## 祇：女神之路
 
-已检查当前模组列表，暂未取得符合本前置翻译范围、且有可核对设置界面的收录项。
+当前收录 **1 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+
+
+| GitHub 独立模组（点击跳转） | 固定源码提交 | 本次核对的词库范围 | 状态 |
+| --- | --- | --- | --- |
+| [Lovense Haptics](https://github.com/EzekialSA/REFramework-LS-Plugin) | [`0824cbb4`](https://github.com/EzekialSA/REFramework-LS-Plugin/tree/0824cbb4b1b7684268395ef531365d1ca8508655) | 通用设备连接、强度、事件、测试、停止、诊断及设置菜单（作者本游戏事件配置未经验证；别名不匹配时回退通用配置） | 部分词条已收录；游戏内待验证 |
 
 <a id="onimusha2samuraisdestiny"></a>
 
 ## 鬼武者 2
 
-当前收录 **1 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+当前收录 **2 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
 
 | N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |
 | --- | --- | --- | --- |
 | [#14 Onimusha 2 Modern](https://www.nexusmods.com/onimusha2samuraisdestiny/mods/14) | 脚本标记 0.28.3 | 英文版的手柄操作说明、二周目加成、模组开关、锁定移动、道具图标显示与位置及固定状态提示 | 部分词条已收录；游戏内待验证 |
 
+| GitHub 独立模组（点击跳转） | 固定源码提交 | 本次核对的词库范围 | 状态 |
+| --- | --- | --- | --- |
+| [Lovense Haptics](https://github.com/EzekialSA/REFramework-LS-Plugin) | [`0824cbb4`](https://github.com/EzekialSA/REFramework-LS-Plugin/tree/0824cbb4b1b7684268395ef531365d1ca8508655) | 通用设备连接、强度、事件、测试、停止、诊断及设置菜单（作者本游戏事件配置未经验证；别名不匹配时回退通用配置） | 部分词条已收录；游戏内待验证 |
+
 <a id="megamanstarforcelegacycollection"></a>
 
 ## 流星洛克人 完美合集
 
-已检查当前模组列表，暂未取得符合本前置翻译范围、且有可核对设置界面的收录项。
+当前收录 **2 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+
+
+| GitHub 独立模组（点击跳转） | 固定源码提交 | 本次核对的词库范围 | 状态 |
+| --- | --- | --- | --- |
+| [MMSFLC Stylus](https://github.com/masuexe/mmsflc-stylus) | [`b11baf76`](https://github.com/masuexe/mmsflc-stylus/tree/b11baf764e835d7c0eeeafdb2c0b9c5f948a4010) | 键鼠与触摸输入设置、场景分组、预设、重新绑定、触控校准与调试开关（不含独立绘制的触控指针及动态诊断） | 部分词条已收录；游戏内待验证 |
+| [Lovense Haptics](https://github.com/EzekialSA/REFramework-LS-Plugin) | [`0824cbb4`](https://github.com/EzekialSA/REFramework-LS-Plugin/tree/0824cbb4b1b7684268395ef531365d1ca8508655) | 通用设备连接、强度、事件、测试、停止、诊断及设置菜单（作者本游戏事件配置未经验证；别名不匹配时回退通用配置） | 部分词条已收录；游戏内待验证 |
 
 <a id="ghostsngoblinsresurrection"></a>
 
 ## 经典回归 魔界村
 
-尚未取得可核对的独立 N 网模组列表与设置原包，待补充；不据此判断官方框架的游戏支持情况。
+当前收录 **3 个**。以下记录为本次核对的来源快照，排名与版本可能变化。
+
+
+| GitHub 独立模组（点击跳转） | 固定源码提交 | 本次核对的词库范围 | 状态 |
+| --- | --- | --- | --- |
+| [Lovense Haptics](https://github.com/EzekialSA/REFramework-LS-Plugin) | [`0824cbb4`](https://github.com/EzekialSA/REFramework-LS-Plugin/tree/0824cbb4b1b7684268395ef531365d1ca8508655) | 通用设备连接、强度、事件、测试、停止、诊断及设置菜单（作者本游戏事件配置未经验证；别名不匹配时回退通用配置） | 部分词条已收录；游戏内待验证 |
+| [EMV Engine SILVER](https://github.com/SilverEzredes/EMV-Engine-SILVER) | [`bf19509b`](https://github.com/SilverEzredes/EMV-Engine-SILVER/tree/bf19509bf3aaaa6b60d26dc255e258b203ad0b96) | EMV 工具集的引擎、对象、资源、收藏与控制台设置菜单（整仓仅计一个项目） | 部分词条已收录；游戏内待验证 |
+| [TerraMakaimura](https://github.com/girlwin/TerraMakaimura) | [`d1451824`](https://github.com/girlwin/TerraMakaimura/tree/d145182469f35c6fb48abc59f400b6476e8e8d8e) | 预览版的主线原型提示、难度说明和角色启停按钮（不包含独立绘制的背包、方块及选项界面） | 部分词条已收录；游戏内待验证 |

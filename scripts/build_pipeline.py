@@ -55,6 +55,7 @@ def prepareLocalization(settings, release):
         imgui_patches.patch_imgui_cpp,
         imgui_patches.patch_text_rendering,
         imgui_patches.patch_imgui_widgets,
+        imgui_patches.patchLuaDrawText,
         cmake_patches.patch_cmake_toml,
         imgui_patches.patch_reframework_cpp,
     ):

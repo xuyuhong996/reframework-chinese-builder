@@ -152,6 +152,42 @@ def patch_imgui_widgets(build):
     patchFile(build / "dependencies/imgui/imgui_widgets.cpp", "/* REF_TRANSLATE_WIDGETS */", patches)
 
 
+LUA_DRAW_MARKER = "/* REF_TRANSLATE_LUA_DRAW */"
+LUA_DRAW_INCLUDE = '#include "REFramework.hpp"\n'
+LUA_DRAW_EXPECTED_MATCHES = 1
+LUA_DRAW_SIGNATURES = (
+    "void world_text(const char* text, sol::object world_pos_object, ImU32 color = 0xFFFFFFFF) {",
+    "void text(const char* text, float x, float y, ImU32 color) {",
+)
+LUA_DRAW_CALLS = (
+    "    draw_list->AddText(ImVec2{screen_pos->x, screen_pos->y}, color, text);",
+    "    ImGui::GetBackgroundDrawList()->AddText(ImVec2{x, y}, color, text);",
+)
+LUA_DRAW_TRANSLATION = "    text = reframework::translation::translate(text);\n"
+
+
+def patchLuaDrawText(build):
+    path = build / "src/mods/bindings/ImGui.cpp"
+    content = read_text(path)
+    header = LUA_DRAW_INCLUDE + '#include "Translation.hpp"\n' + LUA_DRAW_MARKER + "\n"
+    if any(content.count(signature) != LUA_DRAW_EXPECTED_MATCHES for signature in LUA_DRAW_SIGNATURES):
+        fail("Lua 绘字函数缺失或重复，已停止汉化补丁。")
+    # 只接入宿主 Lua 绘字接口，文字之外的颜色、坐标与绘制顺序保持原样。
+    translated = tuple(LUA_DRAW_TRANSLATION + call for call in LUA_DRAW_CALLS)
+    if LUA_DRAW_MARKER in content:
+        if content.count(header) != LUA_DRAW_EXPECTED_MATCHES or any(
+            content.count(call) != LUA_DRAW_EXPECTED_MATCHES for call in translated
+        ):
+            fail("Lua 绘字翻译标记与调用不一致，请使用干净上游源码重新构建。")
+        return
+    if LUA_DRAW_TRANSLATION in content:
+        fail("Lua 绘字调用已改变但缺少补丁标记，请使用干净上游源码。")
+    for original, replacement in zip(LUA_DRAW_CALLS, translated, strict=True):
+        content = replaceUnique(content, original, replacement, "Lua 绘字接口")
+    content = replaceUnique(content, LUA_DRAW_INCLUDE, header, "Lua 绘字头文件")
+    write_text(path, content)
+
+
 def patch_reframework_cpp(build: Path):
     patchBuildIdentity(build)
     p = build / "src" / "REFramework.cpp"

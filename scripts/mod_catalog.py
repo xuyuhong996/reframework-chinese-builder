@@ -15,6 +15,7 @@ NEXT_HEADING = "## 提交未汉化 Mod\n"
 INCLUDED_STATUSES = {"included", "partial"}
 ARCHIVE_VERSION_KINDS = {"file", "script", "page_only", "unknown"}
 LOCAL_PATH = re.compile(r"\b[A-Za-z]:[\\/]|file://|\\\\[^\\/\s]+[\\/]", re.I)
+GITHUB_ID = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
 
 
 def tableText(value):
@@ -26,6 +27,14 @@ def tableText(value):
 
 def includedMods(game):
     return [mod for mod in game["mods"] if mod["dictionary_status"] in INCLUDED_STATUSES]
+
+
+def includedGithubMods(game):
+    return [mod for mod in game.get("github_mods", []) if mod["dictionary_status"] in INCLUDED_STATUSES]
+
+
+def supportedMods(game):
+    return includedMods(game) + includedGithubMods(game)
 
 
 def validateReferences(mod, translations, hashes):
@@ -99,6 +108,26 @@ def validateSource(mod):
 
 def validateMod(gameId, mod, dictionaries):
     validatePublicIdentity(gameId, mod)
+    validateModContent(mod, dictionaries)
+
+
+def validateGithubIdentity(mod):
+    identity = mod.get("id")
+    if not isinstance(identity, str) or not GITHUB_ID.fullmatch(identity):
+        raise ValueError("GitHub 模组编号必须为作者名/仓库名。")
+    if any(part in {".", ".."} for part in identity.split("/")):
+        raise ValueError("GitHub 模组编号不能包含相对路径。")
+    address = f"https://github.com/{identity}"
+    if mod.get("url") != address or mod.get("source_repository") != address:
+        raise ValueError("GitHub 模组入口与作者源码仓库必须一致且不含临时参数。")
+    if mod.get("source_type") != "author_github_commit":
+        raise ValueError("GitHub 独立模组必须使用固定的作者源码提交。")
+    if any(key in mod for key in ("path", "archive", "download_path", "local_path")):
+        raise ValueError("公开清单不能保存本机下载或解包路径。")
+    validatePublicMetadata(mod)
+
+
+def validateModContent(mod, dictionaries):
     if mod.get("dictionary_status") not in INCLUDED_STATUSES:
         raise ValueError(f"未收录条目应单列核对结论：{mod['name']}")
     if mod.get("requires_reframework") is not True or mod.get("translation_path_verified") is not True:
@@ -109,6 +138,25 @@ def validateMod(gameId, mod, dictionaries):
         raise ValueError(f"缺少已核对的界面范围或来源：{mod['name']}")
     validateSource(mod)
     validateReferences(mod, *dictionaries)
+
+
+def validateGithubMods(game, dictionaries):
+    mods = game.get("github_mods", [])
+    if not isinstance(mods, list):
+        raise ValueError("GitHub 独立模组必须保存为列表。")
+    # 同一作品已有 N 网条目时，不能再以作者仓库增加一次收录数。
+    repositories = {
+        mod["source_repository"].rstrip("/").casefold()
+        for mod in game["mods"]
+        if mod.get("source_repository")
+    }
+    for mod in mods:
+        validateGithubIdentity(mod)
+        validateModContent(mod, dictionaries)
+        repository = mod["source_repository"].casefold()
+        if repository in repositories:
+            raise ValueError(f"同一游戏重复记录作者仓库：{game['id']}/{mod['id']}")
+        repositories.add(repository)
 
 
 def validateExclusions(gameId, records, includedIds):
@@ -138,6 +186,7 @@ def loadCatalog(root):
             seenMods.add(mod["id"])
             validateMod(gameId, mod, dictionaries)
         validateExclusions(gameId, game.get("reviewed_exclusions", []), seenMods)
+        validateGithubMods(game, dictionaries)
     return catalog
 
 
@@ -168,17 +217,22 @@ def statusText(mod):
 
 
 def renderSummary(catalog):
-    total = sum(len(includedMods(game)) for game in catalog["games"])
+    total = sum(len(supportedMods(game)) for game in catalog["games"])
+    hasGithub = any(includedGithubMods(game) for game in catalog["games"])
+    sourceLabel = "原作者发布链接" if hasGithub else "N 网原链接"
+    linkLabel = (
+        "查看模组来源、名称、版本与汉化范围" if hasGithub else "查看 N 网编号、模组名称、链接、版本与汉化范围"
+    )
     rows = [
-        f"当前记录 **{total} 个**依赖 REFramework、且已有界面英文能由本前置词库匹配的设置模组。清单逐项维护名称、N 网原链接、核对来源／版本和词库范围。",
+        f"当前记录 **{total} 个**依赖 REFramework、且已有界面英文能由本前置词库匹配的设置模组。清单逐项维护名称、{sourceLabel}、核对来源／版本和词库范围。",
         "",
-        "**[查看 N 网编号、模组名称、链接、版本与汉化范围](docs/mod-support.md)** · [查看结构化记录](mod-support.json)",
+        f"**[{linkLabel}](docs/mod-support.md)** · [查看结构化记录](mod-support.json)",
         "",
         "| 游戏 | 已记录的设置模组 | 词库状态 | 游戏内验证 |",
         "| --- | --- | --- | --- |",
     ]
     for game in catalog["games"]:
-        mods = includedMods(game)
+        mods = supportedMods(game)
         name = f"[{tableText(game['name'])}](docs/mod-support.md#{game['id']})"
         verified = "已验证" if mods and all(mod.get("game_verified") for mod in mods) else "待验证"
         if not mods:
@@ -197,21 +251,41 @@ def renderSummary(catalog):
 def renderGameDetails(game):
     rows = [f'<a id="{game["id"]}"></a>', "", f"## {game['name']}", ""]
     mods = includedMods(game)
-    if not mods:
+    total = len(supportedMods(game))
+    if not total:
         rows.append(game.get("note") or "当前尚无已完成词库匹配核对的收录条目，后续继续补充。")
         return rows + [""] + renderExclusions(game)
-    rows.extend(
-        [
-            f"当前收录 **{len(mods)} 个**。以下记录为本次核对的来源快照，排名与版本可能变化。",
-            "",
-            "| N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |",
-            "| --- | --- | --- | --- |",
-        ]
-    )
+    rows.extend([f"当前收录 **{total} 个**。以下记录为本次核对的来源快照，排名与版本可能变化。", ""])
+    if mods:
+        rows.extend(renderNexusMods(mods))
+    rows.extend(renderGithubMods(includedGithubMods(game)))
+    return rows + [""] + renderExclusions(game)
+
+
+def renderNexusMods(mods):
+    rows = [
+        "| N 网编号与模组名称（点击跳转） | 核对来源／版本 | 本次核对的词库范围 | 状态 |",
+        "| --- | --- | --- | --- |",
+    ]
     for mod in mods:
         name = f"[#{mod['id']} {tableText(mod['name'])}]({mod['url']})"
         rows.append(f"| {name} | {versionText(mod)} | {tableText(mod['scope'])} | {statusText(mod)} |")
-    return rows + [""] + renderExclusions(game)
+    return rows
+
+
+def renderGithubMods(mods):
+    if not mods:
+        return []
+    rows = [
+        "",
+        "| GitHub 独立模组（点击跳转） | 固定源码提交 | 本次核对的词库范围 | 状态 |",
+        "| --- | --- | --- | --- |",
+    ]
+    for mod in mods:
+        name = f"[{tableText(mod['name'])}]({mod['url']})"
+        commit = f"[`{mod['source_commit'][:8]}`]({mod['url']}/tree/{mod['source_commit']})"
+        rows.append(f"| {name} | {commit} | {tableText(mod['scope'])} | {statusText(mod)} |")
+    return rows
 
 
 def renderExclusions(game):
