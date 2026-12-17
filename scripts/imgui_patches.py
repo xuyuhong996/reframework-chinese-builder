@@ -156,7 +156,7 @@ LUA_DRAW_MARKER = "/* REF_TRANSLATE_LUA_DRAW */"
 LUA_DRAW_INCLUDE = '#include "REFramework.hpp"\n'
 LUA_DRAW_EXPECTED_MATCHES = 1
 LUA_DRAW_SIGNATURES = (
-    "void world_text(const char* text, sol::object world_pos_object, ImU32 color = 0xFFFFFFFF) {",
+    "void world_text(const char* text, sol::object world_pos_object, sol::object color_obj) {",
     "void text(const char* text, float x, float y, ImU32 color) {",
 )
 LUA_DRAW_CALLS = (
