@@ -8,7 +8,7 @@
 
 ## 原项目与作者
 
-REFramework 的原作者项目为 [praydog/REFramework](https://github.com/praydog/REFramework)。本仓库的自动构建会获取对应官方 Nightly 的源码提交，注入中文文本后生成发布包。
+本汉化版跟随官方 Nightly（开发版）项目 [praydog/REFramework-nightly](https://github.com/praydog/REFramework-nightly) 更新。构建时，系统根据 Nightly 发布标签从源码仓库 [praydog/REFramework](https://github.com/praydog/REFramework) 获取对应版本的源码，注入汉化词库后打包。
 
 本仓库是独立的汉化构建与发布项目，**不是 REFramework 原作者的官方仓库，也不代表原作者提供支持或兼容性保证**。REFramework 本体的源码、更新与技术问题请以原作者仓库为准。
 
