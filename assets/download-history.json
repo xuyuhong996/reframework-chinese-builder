@@ -13,7 +13,7 @@
     },
     "559243286": {
       "name": "REFramework-01422.zip",
-      "downloadCount": 29
+      "downloadCount": 30
     },
     "568554899": {
       "name": "REFramework-01424.zip",
@@ -177,7 +177,7 @@
     },
     "905700307": {
       "name": "REFramework-Nightly-01476.zip",
-      "downloadCount": 31
+      "downloadCount": 33
     }
   },
   "history": [
@@ -487,8 +487,8 @@
     },
     {
       "date": "2026-12-19",
-      "total": 3597
+      "total": 3600
     }
   ],
-  "updatedAt": "2026-12-19T23:27:48+08:00"
+  "updatedAt": "2026-12-19T23:38:22+08:00"
 }
