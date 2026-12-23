@@ -189,7 +189,7 @@
     },
     "926443325": {
       "name": "REFramework-Nightly-01481.zip",
-      "downloadCount": 54
+      "downloadCount": 56
     }
   },
   "history": [
@@ -516,7 +516,11 @@
     {
       "date": "2026-12-23",
       "total": 4062
+    },
+    {
+      "date": "2026-12-24",
+      "total": 4064
     }
   ],
-  "updatedAt": "2026-12-23T23:59:56+08:00"
+  "updatedAt": "2026-12-24T00:05:17+08:00"
 }
