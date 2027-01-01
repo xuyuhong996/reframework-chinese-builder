@@ -193,7 +193,7 @@
     },
     "974722135": {
       "name": "REFramework-Nightly-01482.zip",
-      "downloadCount": 245
+      "downloadCount": 247
     }
   },
   "history": [
@@ -556,7 +556,11 @@
     {
       "date": "2027-01-01",
       "total": 5033
+    },
+    {
+      "date": "2027-01-02",
+      "total": 5035
     }
   ],
-  "updatedAt": "2027-01-01T23:22:00+08:00"
+  "updatedAt": "2027-01-02T00:03:57+08:00"
 }
